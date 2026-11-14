@@ -213,6 +213,9 @@ button{cursor:pointer}
 .gtags{display:inline-flex;gap:4px;margin-left:6px;vertical-align:1px;flex-wrap:wrap}
 .gchip{font-size:11px;padding:1px 7px;border-radius:999px;background:var(--rose-soft);color:var(--rose);font-weight:600}
 .gchip.tb{background:var(--sage-soft);color:var(--sage)}
+.ggrp{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:16px 14px 6px;border-bottom:1px solid var(--line)}
+.ggrp h4{margin:0;font-family:var(--serif,inherit);font-size:1.05rem}
+.ggrp span{font-size:12px;color:var(--muted,inherit);opacity:.8}
 .gchip.fr{background:var(--line);color:var(--ink)}
 .gchip.gf{background:var(--gold-soft);color:var(--gold)}
 .gact{display:flex;gap:2px;align-items:center;justify-content:flex-end}
@@ -887,15 +890,15 @@ Object.assign(T.en,{syncNow:"Share your data.",syncWhy:"Sign in with your Google
 Object.assign(T.fr,{budget:"Budget",menu:"Menu",budgetT:"Notre budget",budgetS:"Ce qu'on prévoit et ce qu'on dépense vraiment, par catégorie. Touchez un montant pour le changer.",bTarget:"Budget visé",bTargetPh:"Montant",bPlan:"Prévu",bReal:"Dépensé",bLeft:"Reste",bLeftT:"sur le budget visé",bLeftP:"sur le prévu",bItem:"Poste",bItemPh:"Ex. : salle, traiteur…",bAdd:"+ Ajouter une ligne",bEmpty:"Ajoutez des montants prévus ou dépensés pour voir le graphique.",
 menuT:"Notre menu",menuS:"Les options pour chaque service. Cochez celles qu'on garde, donnez des étoiles, notez la quantité, le prix et le traiteur.",menuChosen:"Total des options choisies",mChoose:"Choisir",mRating:"Note",mQty:"Quantité",mCost:"Prix $",mVendor:"Traiteur",mAddPh:"Nouvelle option…",
 byCat:"Par catégorie",byPeriod:"Par période",p9:"Dès maintenant",p5:"Entre 8 et 5 mois avant",p2:"Entre 4 et 2 mois avant",p1:"Le dernier mois",p0:"La dernière semaine",pa:"Après le mariage",
-rsvpChart:"Réponses des invités",details:"Détails",gTag:"Groupe",gOrig:"Origine",gFromPh:"Pays, ville, église, labo…",gPeople:"Personnes (avec +1)",gTable:"Table",gPhone:"Téléphone",gEmail:"Courriel",gGift:"Cadeau reçu",gGiftS:"Cadeau ✓",tableS:"Table",ppl:"pers."});
+rsvpChart:"Réponses des invités",details:"Détails",gTag:"Groupe",gNoGroup:"Sans groupe",gOrig:"Origine",gFromPh:"Pays, ville, église, labo…",gPeople:"Personnes (avec +1)",gTable:"Table",gPhone:"Téléphone",gEmail:"Courriel",gGift:"Cadeau reçu",gGiftS:"Cadeau ✓",tableS:"Table",ppl:"pers."});
 Object.assign(T.es,{budget:"Presupuesto",menu:"Menú",budgetT:"Nuestro presupuesto",budgetS:"Lo que prevemos y lo que gastamos de verdad, por categoría. Toca un monto para cambiarlo.",bTarget:"Presupuesto objetivo",bTargetPh:"Monto",bPlan:"Previsto",bReal:"Gastado",bLeft:"Queda",bLeftT:"del presupuesto objetivo",bLeftP:"de lo previsto",bItem:"Concepto",bItemPh:"Ej.: salón, catering…",bAdd:"+ Agregar una línea",bEmpty:"Agrega montos previstos o gastados para ver el gráfico.",
 menuT:"Nuestro menú",menuS:"Las opciones de cada plato. Marca las que se quedan, da estrellas y anota cantidad, precio y proveedor.",menuChosen:"Total de las opciones elegidas",mChoose:"Elegir",mRating:"Nota",mQty:"Cantidad",mCost:"Precio $",mVendor:"Proveedor",mAddPh:"Nueva opción…",
 byCat:"Por categoría",byPeriod:"Por periodo",p9:"Desde ahora",p5:"Entre 8 y 5 meses antes",p2:"Entre 4 y 2 meses antes",p1:"El último mes",p0:"La última semana",pa:"Después de la boda",
-rsvpChart:"Respuestas de los invitados",details:"Detalles",gTag:"Grupo",gOrig:"De dónde",gFromPh:"País, ciudad, iglesia, labo…",gPeople:"Personas (con +1)",gTable:"Mesa",gPhone:"Teléfono",gEmail:"Correo",gGift:"Regalo recibido",gGiftS:"Regalo ✓",tableS:"Mesa",ppl:"pers."});
+rsvpChart:"Respuestas de los invitados",details:"Detalles",gTag:"Grupo",gNoGroup:"Sin grupo",gOrig:"De dónde",gFromPh:"País, ciudad, iglesia, labo…",gPeople:"Personas (con +1)",gTable:"Mesa",gPhone:"Teléfono",gEmail:"Correo",gGift:"Regalo recibido",gGiftS:"Regalo ✓",tableS:"Mesa",ppl:"pers."});
 Object.assign(T.en,{budget:"Budget",menu:"Menu",budgetT:"Our budget",budgetS:"What we plan and what we actually spend, by category. Tap an amount to change it.",bTarget:"Target budget",bTargetPh:"Amount",bPlan:"Planned",bReal:"Spent",bLeft:"Left",bLeftT:"of the target",bLeftP:"of the plan",bItem:"Item",bItemPh:"E.g. venue, caterer…",bAdd:"+ Add a line",bEmpty:"Add planned or spent amounts to see the chart.",
 menuT:"Our menu",menuS:"The options for each course. Tick the ones we keep, give stars, note quantity, price and caterer.",menuChosen:"Total of chosen options",mChoose:"Choose",mRating:"Rating",mQty:"Quantity",mCost:"Price $",mVendor:"Caterer",mAddPh:"New option…",
 byCat:"By category",byPeriod:"By period",p9:"Starting now",p5:"8 to 5 months before",p2:"4 to 2 months before",p1:"The last month",p0:"The last week",pa:"After the wedding",
-rsvpChart:"Guest responses",details:"Details",gTag:"Group",gOrig:"From",gFromPh:"Country, city, church, lab…",gPeople:"People (with +1)",gTable:"Table",gPhone:"Phone",gEmail:"Email",gGift:"Gift received",gGiftS:"Gift ✓",tableS:"Table",ppl:"ppl"});
+rsvpChart:"Guest responses",details:"Details",gTag:"Group",gNoGroup:"No group",gOrig:"From",gFromPh:"Country, city, church, lab…",gPeople:"People (with +1)",gTable:"Table",gPhone:"Phone",gEmail:"Email",gGift:"Gift received",gGiftS:"Gift ✓",tableS:"Table",ppl:"ppl"});
 Object.assign(T.fr,{shareData:"Envoyer mes données",getData:"Recevoir des données",shareS:"Copiez ce code et envoyez-le à l'autre (Messenger, courriel…). Il contient tout ce qui est écrit sur cet appareil.",copy:"Copier",copied:"Copié",selectCopy:"Le code est sélectionné : copiez-le",shareBtn:"Partager",importS:"Collez ici le code reçu, puis touchez Importer. Ce qui manque est ajouté, et rien n'est effacé.",importBtn:"Importer",importOk:"{0} éléments ajoutés ou mis à jour",importErr:"Ce code n'est pas valide. Vérifiez qu'il est complet.",
 bulkT:"Ajouter plusieurs invités d'un coup",bulkPh:"Un nom par ligne. Ajoutez « - oui » à la fin si la personne a confirmé.",bulkBtn:"Ajouter la liste",bulkOk:"{0} invités ajoutés"});
 Object.assign(T.es,{shareData:"Enviar mis datos",getData:"Recibir datos",shareS:"Copia este código y envíaselo al otro (Messenger, correo…). Contiene todo lo escrito en este dispositivo.",copy:"Copiar",copied:"Copiado",selectCopy:"El código está seleccionado: cópialo",shareBtn:"Compartir",importS:"Pega aquí el código recibido y toca Importar. Lo que falta se agrega y no se borra nada.",importBtn:"Importar",importOk:"{0} elementos agregados o actualizados",importErr:"Este código no es válido. Revisa que esté completo.",
@@ -1266,11 +1269,13 @@ function renderGuests(){
     <ul class="rleg">${parts.map(p=>`<li><i style="background:var(${p.c})"></i>${t(p.k)}<b>${p.v}</b><span class="rpc">${tot?Math.round(p.v/tot*100):0} %</span></li>`).join("")}<li class="tot">${t("invited")}<b>${tot}</b><span class="rpc"></span></li></ul>`;
   const F=[["all",t("all")],["a",nm("a")],["b",nm("b")],["both",t("both2")]];
   $("guestFilters").innerHTML=F.map(([k,l])=>`<button class="f" data-gf="${k}" aria-pressed="${ui.guestF===k}">${esc(l)}</button>`).join("");
-  const list=S.guests.filter(g=>ui.guestF==="all"||g.side===ui.guestF);
+  const GORD=["famille","amis","eglise","travail","autre",""];const gk=g=>GTAGS[g.tag]?g.tag:"";
+  const list=S.guests.filter(g=>ui.guestF==="all"||g.side===ui.guestF).sort((a,b)=>GORD.indexOf(gk(a))-GORD.indexOf(gk(b))||(a.from||"~").localeCompare(b.from||"~","fr")||a.name.localeCompare(b.name,"fr"));
+  const gsum={};list.forEach(g=>{gsum[gk(g)]=(gsum[gk(g)]||0)+(+g.n||1)});let gprev=null;
   ui.gopen=ui.gopen||{};
   $("guestList").innerHTML=`<div class="grow hdr"><span>${t("name")}</span><span class="side">${t("side")}</span><span class="n">${t("n")}</span><span>RSVP</span><span>${t("diet")}</span><span></span></div>`+
-   (list.length?list.map(g=>{const op=ui.gopen[g.id];const tags=[g.tag&&GTAGS[g.tag]?`<span class="gchip">${GTAGS[g.tag][L()]}</span>`:"",g.from?`<span class="gchip fr">${esc(g.from)}</span>`:"",g.table?`<span class="gchip tb">${esc(t("tableS"))} ${esc(g.table)}</span>`:"",(+g.n||1)>1?`<span class="gchip tb">${+g.n} ${esc(t("ppl"))}</span>`:"",g.gift?`<span class="gchip gf">${esc(t("gGiftS"))}</span>`:""].join("");
-    return `<div class="grow" data-id="${g.id}"><span class="nm"><span class="ed" data-edit="guests:name">${esc(g.name)}</span>${g.ex?`<span class="ex">${t("exTag")}</span>`:""}<span class="gtags">${tags}</span></span><span class="side">${av(g.side)}</span><span class="n">${+g.n||1}</span>
+   (list.length?list.map(g=>{const k=gk(g),head=k!==gprev?`<div class="ggrp"><h4>${k?GTAGS[k][L()]:esc(t("gNoGroup"))}</h4><span>${gsum[k]} ${esc(t("ppl"))}</span></div>`:"";gprev=k;const op=ui.gopen[g.id];const tags=[g.tag&&GTAGS[g.tag]?`<span class="gchip">${GTAGS[g.tag][L()]}</span>`:"",g.from?`<span class="gchip fr">${esc(g.from)}</span>`:"",g.table?`<span class="gchip tb">${esc(t("tableS"))} ${esc(g.table)}</span>`:"",(+g.n||1)>1?`<span class="gchip tb">${+g.n} ${esc(t("ppl"))}</span>`:"",g.gift?`<span class="gchip gf">${esc(t("gGiftS"))}</span>`:""].join("");
+    return head+`<div class="grow" data-id="${g.id}"><span class="nm"><span class="ed" data-edit="guests:name">${esc(g.name)}</span>${g.ex?`<span class="ex">${t("exTag")}</span>`:""}<span class="gtags">${tags}</span></span><span class="side">${av(g.side)}</span><span class="n">${+g.n||1}</span>
      <span class="rsvpc"><button class="rsvp ${RS[g.rsvp]}" data-act="rsvp">${t(g.rsvp)}</button></span>
      <input class="diet" data-act="diet" value="${esc(g.diet)}" placeholder="${esc(t("dietPh"))}" aria-label="${esc(t("diet"))}">
      <span class="gact"><button class="gmore" type="button" data-act="gopen" aria-expanded="${!!op}" aria-label="${esc(t("details"))}">${op?"−":"⋯"}</button><button class="x" data-act="delguest" aria-label="${esc(t("del"))}">×</button></span>
@@ -1681,7 +1686,8 @@ const nrm=x=>String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036
 const KEYF={menu:x=>x.course+"|"+nrm(x.name),tasks:x=>nrm(typeof x.t==="string"?x.t:(x.t&&(x.t.fr||x.t.es))),guests:x=>nrm(x.name),vendors:x=>nrm(x.name),ideas:x=>nrm(x.text),day:x=>x.time+"|"+nrm(x.text),notes:x=>nrm(x.title),prio:x=>nrm(x.text)};
 function mergeList(local,inc,key,idMap){let n=0;(inc||[]).forEach(it=>{if(!it||!it.id)return;const k=key(it);
   const f=local.find(x=>x.id===it.id)||(k&&local.find(x=>key(x)===k));
-  if(f){idMap&&(idMap[it.id]=f.id);const before=JSON.stringify(f);const keep=f.id;Object.assign(f,JSON.parse(JSON.stringify(it)));f.id=keep;if(JSON.stringify(f)!==before)n++}
+  if(!f&&it.upd)return;
+  if(f){idMap&&(idMap[it.id]=f.id);const before=JSON.stringify(f);const keep=f.id;Object.assign(f,JSON.parse(JSON.stringify(it)));f.id=keep;delete f.upd;if(JSON.stringify(f)!==before)n++}
   else{local.push(JSON.parse(JSON.stringify(it)));n++}});return n}
 function mergeState(inc){
   inc=normalize(inc);let n=0;
