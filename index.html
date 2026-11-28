@@ -1834,20 +1834,24 @@ document.addEventListener("touchend",e=>{if(lbI<0||tx===null)return;const dx=e.c
 /* One-time encrypted import: the list lives encrypted in data/invites.enc and the key
    only travels in the link fragment (#k=...), which is never sent to a server or stored here. */
 async function applyEncImport(){
-  const m=location.hash.match(/k=([A-Za-z0-9_-]+)/);if(!m)return;
+  const m=location.hash.match(/k=([A-Za-z0-9_-]+)/);if(!m)return;const hash=location.hash;
   history.replaceState(null,"",location.pathname+location.search);
   try{
     const b64=x=>Uint8Array.from(atob(x.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
-    const res=await fetch("data/invites.enc?v="+Date.now(),{cache:"no-store"});const raw=b64((await res.text()).trim());
+    const fm=hash.match(/f=([a-z0-9-]+)/);const file=fm?fm[1]:"invites";
+    const res=await fetch("data/"+file+".enc?v="+Date.now(),{cache:"no-store"});const raw=b64((await res.text()).trim());
     const key=await crypto.subtle.importKey("raw",b64(m[1]),"AES-GCM",false,["decrypt"]);
     const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(0,12)},key,raw.slice(12));
-    const n=mergeState(JSON.parse(new TextDecoder().decode(pt)));commit();ui.guestF="all";toast(t("importOk",n));
+    const inc=JSON.parse(new TextDecoder().decode(pt));let d=0;
+    if(inc.delNames){const del=new Set(inc.delNames.map(nrm));const b4=S.guests.length;S.guests=S.guests.filter(g=>!del.has(nrm(g.name)));d=b4-S.guests.length;delete inc.delNames}
+    const n=mergeState(inc)+d;commit();ui.guestF="all";toast(t("importOk",n));
   }catch(e){toast(t("importErr"))}
 }
 renderAll();
 setInterval(softRender,60000);
 initCloud();
 applyEncImport();
+addEventListener("hashchange",applyEncImport);
 </script>
 </body>
 </html>
