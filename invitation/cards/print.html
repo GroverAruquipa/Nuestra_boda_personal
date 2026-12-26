@@ -69,6 +69,26 @@ body.t-sage .card{background:#e3e8da;color:#2f3b2c}body.t-sage .names,body.t-sag
 body.t-sage .amp,body.t-sage .place,body.t-sage .row i{color:#b65a3a}body.t-sage .rule{background:#b65a3a}body.t-sage .small,body.t-sage .seat{color:#46523f}body.t-sage .es,body.t-sage .row span,body.t-sage .qr .url{color:#6f7a66}
 body.t-sage .row{border-color:rgba(47,59,44,.15)}
 
+
+/* photo theme, refined */
+body.t-photo .card[data-v=front]{background:url(../../photos/atardecer-lila.jpg) 50% 45%/cover}
+body.t-photo .card[data-v=front]::before{background:linear-gradient(180deg,rgba(38,20,52,.58) 0%,rgba(38,20,52,.18) 38%,rgba(38,20,52,.12) 55%,rgba(38,20,52,.72) 82%,rgba(38,20,52,.86) 100%)}
+body.t-photo .card[data-v=front]::after{content:"";position:absolute;inset:.3in .24in;border:1px solid rgba(255,255,255,.45);border-radius:2px;pointer-events:none}
+body.t-photo .card[data-v=front] .inner{justify-content:space-between;padding:.26in 0 .2in}
+body.t-photo .card[data-v=front] .names{font-size:50pt;margin:0 0 4pt;text-shadow:0 2px 14px rgba(20,8,30,.55)}
+body.t-photo .card[data-v=front] .date{text-shadow:0 1px 8px rgba(20,8,30,.6)}
+body.t-photo .card[data-v=front] .amp,body.t-photo .card[data-v=front] .place{color:#f6d38e!important}
+body.t-photo .card[data-v=front] .rule{background:#f6d38e;opacity:.9;margin:0 auto 10pt}
+body.t-photo .card[data-v=front] .small{font-size:11pt}
+body.t-photo .card[data-v=front] .g2{margin-bottom:1.9in;position:relative}
+body.t-photo .card[data-v=front] .g2::before{content:"";position:absolute;inset:-14pt -30pt;background:radial-gradient(closest-side,rgba(38,20,52,.38),rgba(38,20,52,0));z-index:-1}
+body.t-photo .card[data-v=front] .g2 .es{text-shadow:0 1px 6px rgba(20,8,30,.7)}
+body.t-photo .card:not([data-v=front]){background:linear-gradient(175deg,#fdf9fb 0%,#f6edf4 60%,#f1e4ef 100%)}
+body.t-photo .card:not([data-v=front])::after{content:"";position:absolute;inset:.3in .24in;border:1px solid rgba(91,42,134,.22);border-radius:2px;pointer-events:none}
+body.t-photo .card:not([data-v=front]) .h{color:#3a2140}
+body.t-photo .card:not([data-v=front]) .row i{color:#b03a6c}
+body.t-photo .card:not([data-v=front]) .qr img{background:#fff;padding:6px;border-radius:8px;box-shadow:0 3px 10px rgba(58,33,64,.14)}
+body.t-photo .card:not([data-v=front]) .sig{color:#3a2140}
 /* blends */
 body.t-h1 .card:not([data-v=front]){background:#3a2140;color:#fbefe6}
 body.t-h1 .card:not([data-v=front]) .small,body.t-h1 .card:not([data-v=front]) .seat{color:#ead7e4}
@@ -115,16 +135,22 @@ body.t-h3 .ag{height:.24in}
   <div class="ag t"></div><div class="ag b"></div>
   <div class="inner">
     <div class="medal"></div>
+    <div class="g g1">
     <div class="motif"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div>
     <p class="small">Après 16 370 km et un oui,<br>nous avons la joie de vous inviter à notre mariage</p>
-    <p class="es">Después de 16.370 km y un sí, tenemos la alegría de invitarte a nuestra boda</p>
+    <p class="es">Después de 16.370 km y un sí,<br>tenemos la alegría de invitarte a nuestra boda</p>
+    </div>
+    <div class="g g2">
     <h1 class="names">Laura <span class="amp">&</span> Grover</h1>
     <p class="date">Samedi 5 juin 2027</p>
     <p class="es" style="margin:0 0 6pt">Sábado 5 de junio de 2027</p>
     <p class="place">Dunham, Québec</p>
+    </div>
+    <div class="g g3">
     <div class="rule"></div>
     <p class="quote">De l'Illimani au Saint-Laurent,<br>nos chemins se rejoignent à Dunham.</p>
     <p class="es">Del Illimani al San Lorenzo, nuestros caminos se unen en Dunham.</p>
+    </div>
   </div>
 </section>
 
@@ -149,7 +175,7 @@ body.t-h3 .ag{height:.24in}
   <div class="ag t"></div><div class="ag b"></div>
   <div class="inner">
     <p class="h">La cérémonie <span style="color:#8a7488;font-size:11pt">· La ceremonia</span></p>
-    <p class="small" style="max-width:3.4in">Nous serions heureux de vous accueillir à la cérémonie.</p>
+    <p class="small" style="max-width:3.6in">Nous serions heureux de vous accueillir<br>à la cérémonie.</p>
     <p class="es">Nos encantaría que nos acompañes en la ceremonia.</p>
     <div class="row" style="margin-top:12pt"><div><b>Cérémonie</b><span>Ceremonia</span></div><i>l'après-midi</i></div>
     <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>Heures et lieu exact sur notre site<br>Horarios y lugar exacto en nuestra página</span></div><i></i></div>
