@@ -89,6 +89,16 @@ body.t-photo .card:not([data-v=front]) .h{color:#3a2140}
 body.t-photo .card:not([data-v=front]) .row i{color:#b03a6c}
 body.t-photo .card:not([data-v=front]) .qr img{background:#fff;padding:6px;border-radius:8px;box-shadow:0 3px 10px rgba(58,33,64,.14)}
 body.t-photo .card:not([data-v=front]) .sig{color:#3a2140}
+
+/* map watermark on backs, map card */
+.wm{position:absolute;left:-.35in;right:-.35in;top:50%;transform:translateY(-50%);opacity:.12;pointer-events:none}
+.wm img{width:100%;display:block;-webkit-mask-image:radial-gradient(ellipse 60% 55% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 60% 55% at 50% 50%,#000 55%,transparent 100%)}
+body.nowm .wm{display:none}
+.card[data-v=map] .inner{justify-content:flex-start;padding-top:.15in}
+.mapimg{width:100%;border-radius:6px;box-shadow:0 4px 14px rgba(58,33,64,.18);margin:8pt 0 12pt}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8pt 14pt;width:100%;text-align:left}
+.facts b{display:block;font-family:Gloock,serif;font-weight:400;font-size:13.5pt;color:#b03a6c}
+.facts span{font-size:8.8pt;color:#6b5568;line-height:1.3;display:block}
 /* blends */
 body.t-h1 .card:not([data-v=front]){background:#3a2140;color:#fbefe6}
 body.t-h1 .card:not([data-v=front]) .small,body.t-h1 .card:not([data-v=front]) .seat{color:#ead7e4}
@@ -130,60 +140,7 @@ body.t-h3 .ag{height:.24in}
 </head>
 <body>
 
-<!-- Front, both invitations -->
-<section class="card" data-v="front">
-  <div class="ag t"></div><div class="ag b"></div>
-  <div class="inner">
-    <div class="medal"></div>
-    <div class="g g1">
-    <div class="motif"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div>
-    <p class="small">Après 16 370 km et un oui,<br>nous avons la joie de vous inviter à notre mariage</p>
-    <p class="es">Después de 16.370 km y un sí,<br>tenemos la alegría de invitarte a nuestra boda</p>
-    </div>
-    <div class="g g2">
-    <h1 class="names">Laura <span class="amp">&</span> Grover</h1>
-    <p class="date">Samedi 5 juin 2027</p>
-    <p class="es" style="margin:0 0 6pt">Sábado 5 de junio de 2027</p>
-    <p class="place">Dunham, Québec</p>
-    </div>
-    <div class="g g3">
-    <div class="rule"></div>
-    <p class="quote">De l'Illimani au Saint-Laurent,<br>nos chemins se rejoignent à Dunham.</p>
-    <p class="es">Del Illimani al San Lorenzo, nuestros caminos se unen en Dunham.</p>
-    </div>
-  </div>
-</section>
-
-<!-- Back, ceremony and reception -->
-<section class="card" data-v="back-r">
-  <div class="ag t"></div><div class="ag b"></div>
-  <div class="inner">
-    <p class="h">Le programme <span style="color:#8a7488;font-size:11pt">· El programa</span></p>
-    <div class="row"><div><b>Cérémonie</b><span>Ceremonia</span></div><i>l'après-midi</i></div>
-    <div class="row"><div><b>Réception</b><span>Recepción</span></div><i>jusqu'au soir</i></div>
-    <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>Heures et lieu exact sur notre site<br>Horarios y lugar exacto en nuestra página</span></div><i></i></div>
-    <p class="seat">Nous avons réservé ____ place(s) en votre honneur.<br><span class="es">Hemos reservado ____ lugar(es) en tu honor.</span></p>
-    <div class="qr"><img src="qr-r.svg" alt=""><div><p><b>Répondez avant le 24 avril 2027</b><br>Responde antes del 24 de abril de 2027</p><p class="url">groveraruquipa.github.io/<br>Nuestra_boda_personal/invitation</p></div></div>
-    <p class="small" style="margin-top:12pt">Tenue chic champêtre · <i>Elegante campestre</i></p>
-    <p class="small" style="margin-top:10pt">Avec amour · <i>Con cariño</i></p>
-    <p class="sig">Laura & Grover</p>
-  </div>
-</section>
-
-<!-- Back, ceremony only -->
-<section class="card" data-v="back-c">
-  <div class="ag t"></div><div class="ag b"></div>
-  <div class="inner">
-    <p class="h">La cérémonie <span style="color:#8a7488;font-size:11pt">· La ceremonia</span></p>
-    <p class="small" style="max-width:3.6in">Nous serions heureux de vous accueillir<br>à la cérémonie.</p>
-    <p class="es">Nos encantaría que nos acompañes en la ceremonia.</p>
-    <div class="row" style="margin-top:12pt"><div><b>Cérémonie</b><span>Ceremonia</span></div><i>l'après-midi</i></div>
-    <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>Heures et lieu exact sur notre site<br>Horarios y lugar exacto en nuestra página</span></div><i></i></div>
-    <div class="qr"><img src="qr-c.svg" alt=""><div><p><b>Répondez avant le 24 avril 2027</b><br>Responde antes del 24 de abril de 2027</p><p class="url">groveraruquipa.github.io/<br>Nuestra_boda_personal/invitation/?inv=c</p></div></div>
-    <p class="small" style="margin-top:14pt">Avec amour · <i>Con cariño</i></p>
-    <p class="sig">Laura & Grover</p>
-  </div>
-</section>
+<div id="cards"></div>
 
 <!-- Online flyer, 1080 x 1350 -->
 <section class="flyer" data-v="flyer">
@@ -206,7 +163,50 @@ body.t-h3 .ag{height:.24in}
 </section>
 
 <script>
-const q=new URLSearchParams(location.search),v=q.get("v");if(q.get("t"))document.body.classList.add("t-"+q.get("t"));
+
+const Q=new URLSearchParams(location.search),LANG=Q.get("lang")||"bi";
+const D={
+fr:{open:"Après 16 370 km et un oui,<br>nous avons la joie de vous inviter à notre mariage",date:"Samedi 5 juin 2027",quote:"De l'Illimani au Saint-Laurent,<br>nos chemins se rejoignent à Dunham.",prog:"Le programme",cer:"Cérémonie",rec:"Réception",cerT:"l'après-midi",recT:"jusqu'au soir",site:"Heures et lieu exact sur notre site",seat:"Nous avons réservé ____ place(s) en votre honneur.",by:"Répondez avant le 24 avril 2027",dress:"Tenue chic champêtre",love:"Avec amour",cerH:"La cérémonie",cerOnly:"Nous serions heureux de vous accueillir<br>à la cérémonie.",mapH:"Notre chemin",mapS:"De La Paz à Dunham, en passant par la Suisse, Besançon et Québec",facts:[["16 370 km","le long chemin de Grover"],["6 869 km","La Paz → Dunham à vol d'oiseau"],["224 km","de Québec à Dunham pour Laura"],["4 pays","Bolivie, Suisse, France, Canada"],["même heure","à La Paz et à Dunham le 5 juin"],["hiver · été","l'hiver à La Paz, l'été à Dunham"]]},
+es:{open:"Después de 16.370 km y un sí,<br>tenemos la alegría de invitarte a nuestra boda",date:"Sábado 5 de junio de 2027",quote:"Del Illimani al San Lorenzo,<br>nuestros caminos se unen en Dunham.",prog:"El programa",cer:"Ceremonia",rec:"Recepción",cerT:"por la tarde",recT:"hasta la noche",site:"Horarios y lugar exacto en nuestra página",seat:"Hemos reservado ____ lugar(es) en tu honor.",by:"Responde antes del 24 de abril de 2027",dress:"Elegante campestre",love:"Con cariño",cerH:"La ceremonia",cerOnly:"Nos encantaría que nos acompañes<br>en la ceremonia.",mapH:"Nuestro camino",mapS:"De La Paz a Dunham, pasando por Suiza, Besanzón y Québec",facts:[["16.370 km","el largo camino de Grover"],["6.869 km","La Paz → Dunham en línea recta"],["224 km","de Québec a Dunham para Laura"],["4 países","Bolivia, Suiza, Francia, Canadá"],["misma hora","en La Paz y en Dunham el 5 de junio"],["invierno · verano","invierno en La Paz, verano en Dunham"]]},
+en:{open:"After 16,370 km and one yes,<br>we joyfully invite you to our wedding",date:"Saturday, June 5, 2027",quote:"From Illimani to the St. Lawrence,<br>our paths meet in Dunham.",prog:"The day",cer:"Ceremony",rec:"Reception",cerT:"afternoon",recT:"into the evening",site:"Times and exact venue on our website",seat:"We have reserved ____ seat(s) in your honor.",by:"Please reply by April 24, 2027",dress:"Garden chic attire",love:"With love",cerH:"The ceremony",cerOnly:"We would be delighted<br>to have you at the ceremony.",mapH:"Our path",mapS:"From La Paz to Dunham, by way of Switzerland, Besançon and Québec",facts:[["16,370 km","Grover's long way around"],["6,869 km","La Paz → Dunham as the crow flies"],["224 km","Québec to Dunham for Laura"],["4 countries","Bolivia, Switzerland, France, Canada"],["same time","in La Paz and Dunham on June 5"],["winter · summer","winter in La Paz, summer in Dunham"]]}};
+const bi=LANG==="bi",M=bi?D.fr:D[LANG],S=bi?D.es:null,lq=bi?"fr":LANG;
+const sec=t=>S?`<p class="es">${S[t].replace("<br>"," ")}</p>`:"";
+const secIn=t=>S?` <span style="color:#8a7488;font-size:11pt">· ${S[t]}</span>`:"";
+const rowSub=t=>S?`<span>${S[t]}</span>`:"";
+const URL0="groveraruquipa.github.io/<br>Nuestra_boda_personal/invitation";
+const qr=(k)=>`<div class="qr"><img src="qr-${k}-${lq}.svg" alt=""><div><p><b>${M.by}</b>${S?"<br>"+S.by:""}</p><p class="url">${URL0}</p></div></div>`;
+const AG='<div class="ag t"></div><div class="ag b"></div>',WM=`<div class="wm"><img src="map-wm.svg" alt=""></div>`;
+const motif='<div class="motif"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div>';
+const site=`${M.site}${S?"<br>"+S.site:""}`;
+document.getElementById("cards").innerHTML=`
+<section class="card" data-v="front">${AG}<div class="inner"><div class="medal"></div>
+ <div class="g g1">${motif}<p class="small">${M.open}</p>${S?`<p class="es">${S.open}</p>`:""}</div>
+ <div class="g g2"><h1 class="names">Laura <span class="amp">&amp;</span> Grover</h1><p class="date">${M.date}</p>${S?`<p class="es" style="margin:0 0 6pt">${S.date}</p>`:'<div style="height:4pt"></div>'}<p class="place">Dunham, Québec</p></div>
+ <div class="g g3"><div class="rule"></div><p class="quote">${M.quote}</p>${S?`<p class="es">${S.quote.replace("<br>"," ")}</p>`:""}</div></div></section>
+<section class="card" data-v="back-r">${AG}${WM}<div class="inner">
+ <p class="h">${M.prog}${secIn("prog")}</p>
+ <div class="row"><div><b>${M.cer}</b>${rowSub("cer")}</div><i>${M.cerT}</i></div>
+ <div class="row"><div><b>${M.rec}</b>${rowSub("rec")}</div><i>${M.recT}</i></div>
+ <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>${site}</span></div><i></i></div>
+ <p class="seat">${M.seat}${S?`<br><span class="es">${S.seat}</span>`:""}</p>
+ ${qr("r")}
+ <p class="small" style="margin-top:12pt">${M.dress}${S?` · <i>${S.dress}</i>`:""}</p>
+ <p class="small" style="margin-top:10pt">${M.love}${S?` · <i>${S.love}</i>`:""}</p>
+ <p class="sig">Laura &amp; Grover</p></div></section>
+<section class="card" data-v="back-c">${AG}${WM}<div class="inner">
+ <p class="h">${M.cerH}${secIn("cerH")}</p>
+ <p class="small" style="max-width:3.6in">${M.cerOnly}</p>${sec("cerOnly")}
+ <div class="row" style="margin-top:12pt"><div><b>${M.cer}</b>${rowSub("cer")}</div><i>${M.cerT}</i></div>
+ <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>${site}</span></div><i></i></div>
+ ${qr("c")}
+ <p class="small" style="margin-top:14pt">${M.love}${S?` · <i>${S.love}</i>`:""}</p>
+ <p class="sig">Laura &amp; Grover</p></div></section>
+<section class="card" data-v="map">${AG}<div class="inner">
+ <p class="h">${M.mapH}${secIn("mapH")}</p><p class="small" style="font-size:9.5pt">${M.mapS}</p>
+ <img class="mapimg" src="map-${lq}.svg" alt="">
+ <div class="facts">${M.facts.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("")}</div>
+ <p class="sig" style="font-size:20pt;margin-top:12pt">Laura &amp; Grover</p></div></section>`;
+const q=Q,v=q.get("v");if(q.get("t"))document.body.classList.add("t-"+q.get("t"));
 if(v){const vs=v.split(",");document.querySelectorAll("[data-v]").forEach(el=>el.hidden=!vs.includes(el.dataset.v));}
 </script>
 </body>
