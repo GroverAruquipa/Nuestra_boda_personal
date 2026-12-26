@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cartes · Laura & Grover</title>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Pinyon+Script&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@page{size:5in 7in;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#ddd;font-family:Karla,sans-serif;color:#2b1a2e}
+.card{width:5in;height:7in;background:#fffbfd;position:relative;overflow:hidden;margin:0 auto 20px;page-break-after:always;display:flex;flex-direction:column;align-items:center;text-align:center}
+@media print{body{background:none}.card{margin:0}}
+.ag{position:absolute;left:0;right:0;height:.16in;background:repeating-linear-gradient(90deg,#c41e5b 0 .2in,#f2a63b .2in .33in,#1d8a6b .33in .44in,#5b2a86 .44in .64in,#e8503a .64in .73in,#f7d34a .73in .8in,#2a4f9b .8in .98in)}
+.ag.t{top:0}.ag.b{bottom:0}
+.inner{position:absolute;inset:.42in .38in;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.small{font-size:10.5pt;line-height:1.45;color:#5d4a5b;margin:0}
+.es{font-size:9.5pt;color:#8a7488;font-style:italic;margin:3pt 0 0}
+.names{font-family:"Pinyon Script",cursive;font-size:46pt;white-space:nowrap;line-height:1;margin:10pt 0 8pt;color:#2b1a2e}
+.amp{color:#cf4f74}
+.date{font-family:Gloock,serif;font-size:16pt;margin:6pt 0 2pt}
+.place{font-family:Gloock,serif;font-size:12.5pt;color:#cf4f74;margin:0}
+.rule{width:1.1in;height:1px;background:#cf4f74;opacity:.5;margin:14pt auto}
+.quote{font-family:Gloock,serif;font-size:11.5pt;line-height:1.35;margin:0}
+.h{font-family:Gloock,serif;font-size:15pt;margin:0 0 8pt}
+.row{display:grid;grid-template-columns:1fr auto;gap:10pt;width:3.3in;text-align:left;padding:5pt 0;border-bottom:1px solid rgba(43,26,46,.12)}
+.row b{font-family:Gloock,serif;font-weight:400;font-size:13pt}
+.row span{font-size:9pt;color:#8a7488;display:block}
+.row i{font-style:normal;font-family:Gloock,serif;font-size:13pt;color:#cf4f74;white-space:nowrap;align-self:center}
+.seat{font-size:10.5pt;margin:12pt 0 0;line-height:1.5}
+.qr{display:flex;gap:12pt;align-items:center;margin-top:14pt;text-align:left}
+.qr img{width:1.05in;height:1.05in}
+.qr p{margin:0;font-size:9.5pt;line-height:1.45;max-width:2.1in}
+.qr .url{font-size:7.5pt;color:#8a7488;word-break:break-all;margin-top:4pt}
+.sig{font-family:"Pinyon Script",cursive;font-size:22pt;margin:8pt 0 0}
+.motif{display:flex;gap:6pt;justify-content:center;margin:0 0 4pt}
+.motif i{width:7pt;height:7pt;transform:rotate(45deg);display:block}
+/* flyer */
+.flyer{width:540px;height:675px;margin:0 auto 20px;position:relative;overflow:hidden;background:#2b1a2e;color:#fff;font-family:Karla,sans-serif}
+.flyer .ph{position:absolute;inset:0 0 auto 0;height:330px;background:url(../../photos/atardecer-rosa.jpg) center 60%/cover}
+.flyer .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,46,0) 40%,#2b1a2e 100%)}
+.flyer .top{position:absolute;left:0;right:0;top:150px;text-align:center}
+.flyer .names{color:#fff;font-size:62px;margin:0}
+.flyer .body{position:absolute;left:30px;right:30px;top:300px}
+.flyer h2{font-family:Gloock,serif;font-weight:400;font-size:27px;line-height:1.15;margin:0}
+.flyer .esl{font-family:Gloock,serif;font-size:19px;color:#ffc2d4;margin:6px 0 0}
+.flyer .d{font-size:15px;margin:12px 0 0;color:#f2dfe8}
+.flyer .tz{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:14px}
+.flyer .tz div{background:rgba(255,255,255,.09);border-radius:8px;padding:6px 10px;display:flex;justify-content:space-between;font-size:13.5px}
+.flyer .tz b{font-weight:400}.flyer .tz span{color:#ffb3c9;font-weight:700;white-space:nowrap}
+.flyer .foot{position:absolute;left:30px;right:30px;bottom:24px;display:flex;gap:14px;align-items:center}
+.flyer .foot img{width:92px;height:92px;background:#fff;padding:6px;border-radius:8px}
+.flyer .foot p{margin:0;font-size:13.5px;line-height:1.45;color:#f2dfe8}
+.flyer .ag{height:9px;top:auto;bottom:0}
+
+/* themes ?t= */
+body.t-plum .card{background:#3a2140;color:#fbefe6}
+body.t-plum .small,body.t-plum .seat{color:#ead7e4}body.t-plum .es,body.t-plum .row span,body.t-plum .qr .url{color:#c9aec3}
+body.t-plum .names,body.t-plum .date,body.t-plum .quote,body.t-plum .h{color:#fbefe6}body.t-plum .amp,body.t-plum .place,body.t-plum .row i{color:#f4b6c9}
+body.t-plum .rule{background:#e9c27a}body.t-plum .row{border-color:rgba(255,255,255,.15)}body.t-plum .qr img{background:#fff;padding:5px;border-radius:6px}
+body.t-photo .card[data-v=front]{background:url(../../photos/atardecer-lila.jpg) center/cover;color:#fff}
+body.t-photo .card[data-v=front]::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,16,40,.55),rgba(30,16,40,.25) 40%,rgba(30,16,40,.7))}
+body.t-photo .card[data-v=front] *{color:#fff!important}body.t-photo .card[data-v=front] .es{color:#f3dcea!important}body.t-photo .card[data-v=front] .rule{background:#fff}
+body.t-photo .card[data-v=front] .names{text-shadow:0 2px 12px rgba(0,0,0,.35)}
+body.t-photo .card:not([data-v=front]){background:linear-gradient(170deg,#efe0f3,#f8e4ea)}
+body.t-blush .card{background:linear-gradient(165deg,#f7dfe7 0%,#ead9f1 100%)}
+body.t-blush .inner::before{content:"";position:absolute;inset:-.12in -.1in;border:1.2px solid rgba(91,42,134,.35);border-radius:1.8in 1.8in 10px 10px}
+body.t-blush .rule{background:#5b2a86}body.t-blush .place,body.t-blush .amp,body.t-blush .row i{color:#a0306a}
+body.t-sage .card{background:#e3e8da;color:#2f3b2c}body.t-sage .names,body.t-sage .date,body.t-sage .quote,body.t-sage .h{color:#2f3b2c}
+body.t-sage .amp,body.t-sage .place,body.t-sage .row i{color:#b65a3a}body.t-sage .rule{background:#b65a3a}body.t-sage .small,body.t-sage .seat{color:#46523f}body.t-sage .es,body.t-sage .row span,body.t-sage .qr .url{color:#6f7a66}
+body.t-sage .row{border-color:rgba(47,59,44,.15)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- Front, both invitations -->
+<section class="card" data-v="front">
+  <div class="ag t"></div><div class="ag b"></div>
+  <div class="inner">
+    <div class="motif"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div>
+    <p class="small">Après 16 370 km et un oui,<br>nous avons la joie de vous inviter à notre mariage</p>
+    <p class="es">Después de 16.370 km y un sí, tenemos la alegría de invitarte a nuestra boda</p>
+    <h1 class="names">Laura <span class="amp">&</span> Grover</h1>
+    <p class="date">Samedi 5 juin 2027</p>
+    <p class="es" style="margin:0 0 6pt">Sábado 5 de junio de 2027</p>
+    <p class="place">Dunham, Québec</p>
+    <div class="rule"></div>
+    <p class="quote">De l'Illimani au Saint-Laurent,<br>nos chemins se rejoignent à Dunham.</p>
+    <p class="es">Del Illimani al San Lorenzo, nuestros caminos se unen en Dunham.</p>
+  </div>
+</section>
+
+<!-- Back, ceremony and reception -->
+<section class="card" data-v="back-r">
+  <div class="ag t"></div><div class="ag b"></div>
+  <div class="inner">
+    <p class="h">Le programme <span style="color:#8a7488;font-size:11pt">· El programa</span></p>
+    <div class="row"><div><b>Cérémonie</b><span>Ceremonia</span></div><i>l'après-midi</i></div>
+    <div class="row"><div><b>Réception</b><span>Recepción</span></div><i>jusqu'au soir</i></div>
+    <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>Heures et lieu exact sur notre site<br>Horarios y lugar exacto en nuestra página</span></div><i></i></div>
+    <p class="seat">Nous avons réservé ____ place(s) en votre honneur.<br><span class="es">Hemos reservado ____ lugar(es) en tu honor.</span></p>
+    <div class="qr"><img src="qr-r.svg" alt=""><div><p><b>Répondez avant le 24 avril 2027</b><br>Responde antes del 24 de abril de 2027</p><p class="url">groveraruquipa.github.io/<br>Nuestra_boda_personal/invitation</p></div></div>
+    <p class="small" style="margin-top:12pt">Tenue chic champêtre · <i>Elegante campestre</i></p>
+    <p class="small" style="margin-top:10pt">Avec amour · <i>Con cariño</i></p>
+    <p class="sig">Laura & Grover</p>
+  </div>
+</section>
+
+<!-- Back, ceremony only -->
+<section class="card" data-v="back-c">
+  <div class="ag t"></div><div class="ag b"></div>
+  <div class="inner">
+    <p class="h">La cérémonie <span style="color:#8a7488;font-size:11pt">· La ceremonia</span></p>
+    <p class="small" style="max-width:3.4in">Nous serions heureux de vous accueillir à la cérémonie.</p>
+    <p class="es">Nos encantaría que nos acompañes en la ceremonia.</p>
+    <div class="row" style="margin-top:12pt"><div><b>Cérémonie</b><span>Ceremonia</span></div><i>l'après-midi</i></div>
+    <div class="row" style="border:0"><div><b>Dunham, Québec</b><span>Heures et lieu exact sur notre site<br>Horarios y lugar exacto en nuestra página</span></div><i></i></div>
+    <div class="qr"><img src="qr-c.svg" alt=""><div><p><b>Répondez avant le 24 avril 2027</b><br>Responde antes del 24 de abril de 2027</p><p class="url">groveraruquipa.github.io/<br>Nuestra_boda_personal/invitation/?inv=c</p></div></div>
+    <p class="small" style="margin-top:14pt">Avec amour · <i>Con cariño</i></p>
+    <p class="sig">Laura & Grover</p>
+  </div>
+</section>
+
+<!-- Online flyer, 1080 x 1350 -->
+<section class="flyer" data-v="flyer">
+  <div class="ph"></div>
+  <div class="top"><p class="names">Laura & Grover</p></div>
+  <div class="body">
+    <h2>Vous ne pouvez pas être là ?<br>Suivez la cérémonie en direct.</h2>
+    <p class="esl">¿No puedes venir? Acompáñanos en vivo.</p>
+    <p class="d">Samedi 5 juin 2027 · Sábado 5 de junio de 2027 · Dunham, Québec</p>
+    <div class="tz">
+      <div><b>Québec · La Paz</b><span>même heure</span></div>
+      <div><b>Lima · Bogotá</b><span>−1 h</span></div>
+      <div><b>Buenos Aires</b><span>+1 h</span></div>
+      <div><b>Paris · Berne</b><span>+6 h</span></div>
+    </div>
+  </div>
+  <p style="position:absolute;left:30px;right:30px;top:520px;margin:0;font-size:13px;color:#cbb5c6">Heure exacte bientôt sur le site · Hora exacta muy pronto en la página</p>
+  <div class="foot"><img src="qr-online.svg" alt=""><p>Le lien du direct et l'heure chez vous : scannez le code.<br>El enlace y la hora en tu país: escanea el código.</p></div>
+  <div class="ag"></div>
+</section>
+
+<script>
+const q=new URLSearchParams(location.search),v=q.get("v");if(q.get("t"))document.body.classList.add("t-"+q.get("t"));
+if(v){const vs=v.split(",");document.querySelectorAll("[data-v]").forEach(el=>el.hidden=!vs.includes(el.dataset.v));}
+</script>
+</body>
+</html>
