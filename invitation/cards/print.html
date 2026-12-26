@@ -68,6 +68,43 @@ body.t-blush .rule{background:#5b2a86}body.t-blush .place,body.t-blush .amp,body
 body.t-sage .card{background:#e3e8da;color:#2f3b2c}body.t-sage .names,body.t-sage .date,body.t-sage .quote,body.t-sage .h{color:#2f3b2c}
 body.t-sage .amp,body.t-sage .place,body.t-sage .row i{color:#b65a3a}body.t-sage .rule{background:#b65a3a}body.t-sage .small,body.t-sage .seat{color:#46523f}body.t-sage .es,body.t-sage .row span,body.t-sage .qr .url{color:#6f7a66}
 body.t-sage .row{border-color:rgba(47,59,44,.15)}
+
+/* blends */
+body.t-h1 .card:not([data-v=front]){background:#3a2140;color:#fbefe6}
+body.t-h1 .card:not([data-v=front]) .small,body.t-h1 .card:not([data-v=front]) .seat{color:#ead7e4}
+body.t-h1 .card:not([data-v=front]) .es,body.t-h1 .card:not([data-v=front]) .row span,body.t-h1 .card:not([data-v=front]) .qr .url{color:#c9aec3}
+body.t-h1 .card:not([data-v=front]) .names,body.t-h1 .card:not([data-v=front]) .date,body.t-h1 .card:not([data-v=front]) .quote,body.t-h1 .card:not([data-v=front]) .h,body.t-h1 .card:not([data-v=front]) .sig{color:#fbefe6}
+body.t-h1 .card:not([data-v=front]) .amp,body.t-h1 .card:not([data-v=front]) .place,body.t-h1 .card:not([data-v=front]) .row i{color:#f4b6c9}
+body.t-h1 .card:not([data-v=front]) .rule{background:#e9c27a}
+body.t-h1 .card:not([data-v=front]) .row{border-color:rgba(255,255,255,.15)}
+body.t-h1 .card:not([data-v=front]) .qr img{background:#fff;padding:5px;border-radius:6px}
+body.t-h1 .card[data-v=front]{background:url(../../photos/atardecer-lila.jpg) center/cover;color:#fff}
+body.t-h1 .card[data-v=front]::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,18,48,.62),rgba(40,18,48,.42) 45%,rgba(40,18,48,.78))}
+body.t-h1 .card[data-v=front] *{color:#fff!important}body.t-h1 .card[data-v=front] .es{color:#f3dcea!important}body.t-h1 .card[data-v=front] .amp,body.t-h1 .card[data-v=front] .place{color:#ffc4d6!important}body.t-h1 .card[data-v=front] .rule{background:#e9c27a}
+body.t-h2 .card[data-v=front]{background:#3a2140;color:#fbefe6}
+body.t-h2 .card[data-v=front] .small,body.t-h2 .card[data-v=front] .seat{color:#ead7e4}
+body.t-h2 .card[data-v=front] .es,body.t-h2 .card[data-v=front] .row span,body.t-h2 .card[data-v=front] .qr .url{color:#c9aec3}
+body.t-h2 .card[data-v=front] .names,body.t-h2 .card[data-v=front] .date,body.t-h2 .card[data-v=front] .quote,body.t-h2 .card[data-v=front] .h,body.t-h2 .card[data-v=front] .sig{color:#fbefe6}
+body.t-h2 .card[data-v=front] .amp,body.t-h2 .card[data-v=front] .place,body.t-h2 .card[data-v=front] .row i{color:#f4b6c9}
+body.t-h2 .card[data-v=front] .rule{background:#e9c27a}
+body.t-h2 .card[data-v=front] .row{border-color:rgba(255,255,255,.15)}
+body.t-h2 .card[data-v=front] .qr img{background:#fff;padding:5px;border-radius:6px}
+body.t-h2 .medal{display:block!important}
+body.t-h2 .card:not([data-v=front]){background:#f6ece0}
+body.t-h2 .card:not([data-v=front]) .row i,body.t-h2 .card:not([data-v=front]) .amp{color:#a0306a}
+body.t-h3 .card{background:#3a2140;color:#fbefe6}
+body.t-h3 .card .small,body.t-h3 .card .seat{color:#ead7e4}
+body.t-h3 .card .es,body.t-h3 .card .row span,body.t-h3 .card .qr .url{color:#c9aec3}
+body.t-h3 .card .names,body.t-h3 .card .date,body.t-h3 .card .quote,body.t-h3 .card .h,body.t-h3 .card .sig{color:#fbefe6}
+body.t-h3 .card .amp,body.t-h3 .card .place,body.t-h3 .card .row i{color:#f4b6c9}
+body.t-h3 .card .rule{background:#e9c27a}
+body.t-h3 .card .row{border-color:rgba(255,255,255,.15)}
+body.t-h3 .card .qr img{background:#fff;padding:5px;border-radius:6px}
+body.t-h3 .card[data-v=front]{background:linear-gradient(180deg,rgba(58,33,64,0) 22%,rgba(58,33,64,.85) 40%,#3a2140 50%),url(../../photos/atardecer-lila.jpg) center top/auto 62% no-repeat,#3a2140}
+body.t-h3 .card[data-v=front] .inner{justify-content:flex-end;padding-bottom:.1in}
+body.t-h3 .card[data-v=front] .motif{display:none}
+body.t-h3 .ag{height:.24in}
+.medal{display:none;width:1.45in;height:1.45in;border-radius:50%;background:url(../../photos/atardecer-lila.jpg) center/cover;border:3px solid #e9c27a;box-shadow:0 0 0 6px rgba(233,194,122,.18);margin:0 0 10pt}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -77,6 +114,7 @@ body.t-sage .row{border-color:rgba(47,59,44,.15)}
 <section class="card" data-v="front">
   <div class="ag t"></div><div class="ag b"></div>
   <div class="inner">
+    <div class="medal"></div>
     <div class="motif"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div>
     <p class="small">Après 16 370 km et un oui,<br>nous avons la joie de vous inviter à notre mariage</p>
     <p class="es">Después de 16.370 km y un sí, tenemos la alegría de invitarte a nuestra boda</p>
