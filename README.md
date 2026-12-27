@@ -34,3 +34,11 @@ L'icône s'ajoute à l'écran d'accueil, l'application s'ouvre en plein écran a
 - **Réglages** : noms, villes, fuseaux horaires, date (le jour est facultatif) et lieu.
 - **Effacer les exemples** : retire les invités, fournisseurs, idées et horaires d'exemple.
 - Touchez une photo pour l'agrandir.
+
+
+## Réponses RSVP (site d'invitation)
+
+Le formulaire du site d'invitation enregistre chaque réponse dans Firestore (collection `rsvps`).
+Pour l'activer, ouvrez Firebase > Firestore Database > **Rules**, et remplacez le contenu par `firestore.rules`
+(en gardant vos deux adresses Gmail), puis **Publier**.
+Les invités peuvent envoyer une réponse ; seuls vous deux pouvez les lire, dans l'app : onglet Invités > « Réponses du site d'invitation ».

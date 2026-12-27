@@ -197,6 +197,16 @@ button{cursor:pointer}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--c-yes:#319466;--c-wait:#bb8326;--c-no:#d05a7a}}
 :root[data-theme="dark"]{--c-yes:#319466;--c-wait:#bb8326;--c-no:#d05a7a}
 /* RSVP donut */
+
+.webrsvp{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:18px}
+.webrsvp h3{margin:0 0 4px;font-size:20px}.webrsvp .sub2{color:var(--muted);font-size:14px;margin:0 0 12px}
+.wr-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-bottom:12px}
+.wr-stats div{border:1px solid var(--line);border-radius:12px;padding:8px 10px}.wr-stats b{display:block;font-size:22px;line-height:1.1}.wr-stats span{font-size:12.5px;color:var(--muted)}
+.wr-row{border-top:1px solid var(--line);padding:10px 0}.wr-row summary{cursor:pointer;display:flex;gap:8px;align-items:center;flex-wrap:wrap;list-style:none}
+.wr-row summary::-webkit-details-marker{display:none}.wr-row .who{font-weight:700}.wr-row .when{color:var(--muted);font-size:12.5px;margin-left:auto}
+.wr-chip{font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:#fff}.wr-chip.both{background:var(--c-yes)}.wr-chip.cer{background:#5b2a86}.wr-chip.no{background:var(--c-no)}.wr-chip.warn{background:#c98a1e}
+.wr-det{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px;margin-top:8px}.wr-det dt{color:var(--muted)}.wr-det dd{margin:0}
+.wr-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .rsvpcard{display:flex;align-items:center;gap:26px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-bottom:18px}
 .donut{width:150px;height:150px;flex:none}
 .donut circle.seg{fill:none;stroke-width:22;transition:stroke-width .2s}
@@ -711,6 +721,7 @@ footer .s{font-family:var(--script);font-size:26px;color:var(--rose);display:blo
     <div class="head"><h2 data-i18n="guestsT"></h2></div>
     <p class="sub" data-i18n="guestsS"></p>
     <div class="rsvpcard" id="gsum"></div>
+    <div class="webrsvp" id="webRsvp"></div>
     <form class="add" id="guestForm">
       <input type="text" id="gName" data-i18n-ph="gNamePh" required>
       <select id="gSide" aria-label="Côté"></select>
@@ -1525,7 +1536,7 @@ function renderMenu(){
     </div>`).join("")}
     <form data-act="addmenu" data-course="${k}"><input placeholder="${esc(t("mAddPh"))}" aria-label="${esc(t("mAddPh"))}" required><button class="primary">${t("add")}</button></form></div>`).join("");
 }
-function renderAll(){applyI18n();renderHeroStatic();renderTabs();renderHome();renderPrio();renderMapMode();renderMap();renderPaper();renderTasks();renderGuests();renderBudget();renderMenu();renderVendors();renderIdeas();renderDay();makeEditable()}
+function renderAll(){applyI18n();renderHeroStatic();renderTabs();renderHome();renderPrio();renderMapMode();renderMap();renderPaper();renderTasks();renderGuests();webRsvp&&webRsvp.render();renderBudget();renderMenu();renderVendors();renderIdeas();renderDay();makeEditable()}
 const editing=()=>{const a=document.activeElement;return !!(a&&a.closest&&(a.closest("[data-edit]")||a.closest("#paper .pt")))};
 function softRender(){if(!editing())renderAll()}
 
@@ -1776,9 +1787,10 @@ async function initCloud(){
         else if(!/closed-by-user|cancelled/.test(c)){toast(t("signErr")+" ("+c+")");setSync("login")}})},
       signOut:()=>auth.signOut()};
     auth.onAuthStateChanged(u=>{
-      if(!u){cloud.ref=null;cloud.user=null;setSync("login");softRender();return}
+      if(!u){cloud.ref=null;cloud.user=null;webRsvp&&webRsvp.stop();setSync("login");softRender();return}
       cloud.user=u;
       cloud.ref=db.doc(FIREBASE_DOC);
+      webRsvp&&webRsvp.start(db);
       if(!cloud.ping){
         const pref=w=>db.doc(`weddings/presence-${w}`);
         cloud.ping=(extra={})=>pref(me).set(Object.assign({seen:Date.now(),away:document.hidden},extra),{merge:true}).catch(()=>{});
@@ -1805,6 +1817,63 @@ async function initCloud(){
   }catch(err){setSync("err")}
 }
 
+
+/* =========================================================
+   9a. RSVP answers from the invitation site (collection rsvps)
+   ========================================================= */
+var webRsvp=(()=>{
+  let list=null,err="",unsub=null;
+  const W={t:["Respuestas del sitio de invitación","Replies from the invitation site","Réponses du site d'invitation"],
+    s:["Lo que los invitados respondieron en el formulario. Se actualiza solo.","What guests sent through the form. Updates live.","Ce que les invités ont envoyé par le formulaire. Mise à jour en direct."],
+    login:["Conéctate con Google para ver las respuestas.","Sign in with Google to see the replies.","Connectez-vous avec Google pour voir les réponses."],
+    rules:["Falta activar el permiso en Firebase (reglas). Mira la nota en el README.","Firebase rules still need the rsvps permission. See the README note.","Il manque la permission dans les règles Firebase. Voir la note du README."],
+    none:["Todavía no hay respuestas.","No replies yet.","Pas encore de réponses."],
+    replies:["respuestas","replies","réponses"],coming:["personas vienen","people coming","personnes viennent"],cer:["solo ceremonia","ceremony only","cérémonie seule"],no:["no vienen","not coming","ne viennent pas"],kids:["niños","kids","enfants"],
+    allergy:["con alergias","with allergies","avec allergies"],visa:["cartas de visa","visa letters","lettres de visa"],
+    both:["Viene","Coming","Vient"],cerOnly:["Ceremonia","Ceremony","Cérémonie"],noC:["No viene","Not coming","Ne vient pas"],severe:["Alergia grave","Severe allergy","Allergie grave"],
+    apply:["Actualizar la lista de invitados","Update the guest list","Mettre à jour la liste d'invités"],csv:["Descargar (CSV)","Download (CSV)","Télécharger (CSV)"],
+    applied:["Lista actualizada: %1 actualizados, %2 agregados.","Guest list updated: %1 updated, %2 added.","Liste mise à jour : %1 modifiés, %2 ajoutés."],
+    f:{contact:["Contacto","Contact","Contact"],allergies:["Alergias","Allergies","Allergies"],diet:["Dieta","Diet","Régime"],alcohol:["Alcohol","Alcohol","Alcool"],chair:["Silla alta","High chair","Chaise haute"],corner:["Rincón niños","Kids' corner","Coin enfants"],access:["Accesibilidad","Accessibility","Accessibilité"],langs:["Idioma","Language","Langue"],transport:["Transporte","Transport","Transport"],abroad:["Del extranjero","From abroad","De l'étranger"],arrival:["Llegada","Arrival","Arrivée"],visa:["Carta visa","Visa letter","Lettre visa"],lodging:["Alojamiento","Lodging","Hébergement"],stay:["Se aloja en","Staying at","Loge à"],brunch:["Brunch","Brunch","Brunch"],trad:["Ropa tradicional","Traditional clothing","Tenue traditionnelle"],side:["Nos conoce por","Knows us via","Nous connaît par"],photos:["Fotos OK","Photos OK","Photos OK"],song:["Canción","Song","Chanson"],congrats:["Felicidades","Congrats","Félicitations"],wish:["Deseo 1er año","1st-year wish","Vœu 1re année"],cries:["Llorará primero","Cries first","Pleurera en premier"],help:["Ayuda","Help","Aide"],msg:["Mensaje","Message","Message"]}};
+  const w=(k,...a)=>{let v=(W[k]||[k,k,k])[L()];a.forEach((x,i)=>v=v.replace("%"+(i+1),x));return v};
+  const ts=r=>r.at&&r.at.toMillis?r.at.toMillis():0;
+  const key=r=>nrm(r.contact||"")||nrm((r.people&&r.people[0]&&r.people[0].name)||r.id);
+  function latest(){const m=new Map();(list||[]).forEach(r=>{const k=key(r),o=m.get(k);if(!o||ts(r)>ts(o))m.set(k,r)});return [...m.values()].sort((a,b)=>ts(b)-ts(a))}
+  const names=r=>(r.people||[]).map(p=>p.name+(p.kid?` (${p.age||"?"})`:"")).join(", ");
+  const val=v=>Array.isArray(v)?v.join(", "):v===true?"✓":String(v);
+  function render(){const el=$("webRsvp");if(!el)return;
+    let h=`<h3>${esc(w("t"))}</h3><p class="sub2">${esc(w("s"))}</p>`;
+    if(!cloud||!cloud.user){el.innerHTML=h+`<p class="empty">${esc(w("login"))}</p>`;return}
+    if(err){el.innerHTML=h+`<p class="empty">${esc(w("rules"))} (${esc(err)})</p>`;return}
+    if(!list){el.innerHTML=h+`<p class="empty">…</p>`;return}
+    const R=latest();if(!R.length){el.innerHTML=h+`<p class="empty">${esc(w("none"))}</p>`;return}
+    const ppl=a=>R.filter(r=>r.attend===a).reduce((n,r)=>n+(r.count||(r.people||[]).length||1),0);
+    const kids=R.filter(r=>r.attend!=="no").reduce((n,r)=>n+(r.people||[]).filter(p=>p.kid).length,0);
+    const all=R.filter(r=>r.attend!=="no"&&((r.allergies||[]).some(x=>x!=="none")||r.allergyOther)).length;
+    const visa=R.filter(r=>r.visa==="yes").length;
+    h+=`<div class="wr-stats">${[[R.length,w("replies")],[ppl("both"),w("coming")],[ppl("cer"),w("cer")],[ppl("no"),w("no")],[kids,w("kids")],[all,w("allergy")],[visa,w("visa")]].map(([n,l])=>`<div><b>${n}</b><span>${esc(l)}</span></div>`).join("")}</div>`;
+    h+=R.map(r=>{const chip=r.attend==="both"?`<span class="wr-chip both">${esc(w("both"))}</span>`:r.attend==="cer"?`<span class="wr-chip cer">${esc(w("cerOnly"))}</span>`:`<span class="wr-chip no">${esc(w("noC"))}</span>`;
+      const det=Object.keys(W.f).filter(k=>r[k]!=null&&r[k]!==""&&!(Array.isArray(r[k])&&!r[k].length)).map(k=>`<dt>${esc(W.f[k][L()])}</dt><dd>${esc(val(r[k]))}</dd>`).join("");
+      const d=ts(r)?new Date(ts(r)).toLocaleDateString(lang,{day:"numeric",month:"short"}):"";
+      return `<details class="wr-row"><summary>${chip}<span class="who">${esc(names(r))}</span>${r.severe==="yes"?`<span class="wr-chip warn">${esc(w("severe"))}</span>`:""}<span class="when">${esc(d)} · ${esc((r.lang||"").toUpperCase())}</span></summary><dl class="wr-det">${det}</dl></details>`}).join("");
+    h+=`<div class="wr-acts"><button class="primary" type="button" id="wrApply">${esc(w("apply"))}</button><button class="ghost" type="button" id="wrCsv">${esc(w("csv"))}</button></div>`;
+    el.innerHTML=h;
+    $("wrApply").onclick=apply;$("wrCsv").onclick=csv;
+  }
+  function apply(){let up=0,add=0;
+    latest().slice().reverse().forEach(r=>{const st=r.attend==="no"?"no":"yes";
+      const note=[...(r.allergies||[]).filter(x=>x!=="none"),r.allergyOther,...(r.diet||[]).filter(x=>x!=="none"),r.dietOther,r.severe==="yes"?"EpiPen":"",r.attend==="cer"?"cérémonie seule":""].filter(Boolean).join(", ");
+      const ps=(r.people||[]).map(p=>nrm(p.name)).filter(Boolean);
+      const g=S.guests.find(g=>{const gn=nrm(g.name);return ps.some(p=>gn===p||gn.includes(p)||(p.length>3&&p.includes(gn)))});
+      if(g){g.rsvp=st;if(note&&!(g.diet||"").includes(note))g.diet=g.diet?g.diet+" · "+note:note;if(r.contact&&!g.email&&!g.phone){if(/@/.test(r.contact))g.email=r.contact;else g.phone=r.contact}up++}
+      else{S.guests.push({id:uid(),name:(r.people||[]).map(p=>p.name).join(" & ")||"?",side:r.side==="laura"?"b":r.side==="grover"?"a":"both",n:Math.max(1,r.count||1),rsvp:st,diet:note,from:"RSVP web",email:/@/.test(r.contact||"")?r.contact:"",phone:/@/.test(r.contact||"")?"":(r.contact||"")});add++}});
+    log("guest","RSVP web");commit();toast(w("applied",up,add))}
+  function csv(){const cols=["at","attend","people","count","lang",...Object.keys(W.f)];const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+    const rows=latest().map(r=>cols.map(c=>c==="at"?(ts(r)?new Date(ts(r)).toISOString():""):c==="people"?names(r):val(r[c]==null?"":r[c])).map(q).join(","));
+    const blob=new Blob(["\ufeff"+cols.join(",")+"\n"+rows.join("\n")],{type:"text/csv"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="rsvp-mariage.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+  return{render,
+    start(db){if(unsub)return;err="";unsub=db.collection("rsvps").onSnapshot(sn=>{list=sn.docs.map(d=>Object.assign({id:d.id},d.data()));err="";render()},e=>{err=(e&&e.code)||"error";render()})},
+    stop(){if(unsub){unsub();unsub=null}list=null;render()}};
+})();
 /* =========================================================
    9b. PHOTOS: sunset slideshow + lightbox
    ========================================================= */

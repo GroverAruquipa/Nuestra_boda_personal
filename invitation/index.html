@@ -3,118 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Laura & Grover · Invitation</title>
+<title>Laura & Grover · 5 juin 2027</title>
 <meta name="description" content="Laura & Grover se marient · 5 juin 2027 · Dunham, Québec">
 <meta property="og:title" content="Laura & Grover · 5 juin 2027">
 <meta property="og:description" content="Après 16 370 km et un oui, nous avons la joie de vous inviter à notre mariage.">
 <meta property="og:image" content="https://groveraruquipa.github.io/Nuestra_boda_personal/photos/atardecer-lila.jpg">
-<meta name="theme-color" content="#2b1a2e">
+<meta name="theme-color" content="#3a2140">
 <link rel="icon" href="../icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Pinyon+Script&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Pinyon+Script&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion, tender and joyful
-   IDEA an evening by the lake where two paths meet; the aguayo weave frames it
-   PICTURE the dusk lake photo full-bleed, then the journey map La Paz to Dunham
-   COLOUR dusk plum ground, warm paper, rose accent, aguayo stripes
-   TYPE Pinyon Script for names, Gloock display, Karla text
-   LAYOUT laptop: photo hero with names low-left; phone: photo, names, date, buttons */
-:root{--plum:#2b1a2e;--ink:#2b1a2e;--soft:#6b5568;--paper:#fffbfd;--bg:#f7f1f4;--rose:#cf4f74;--rose-soft:#fbe4ec;--lav:#e9ddf2;--gold:#a87a26;--line:rgba(43,26,46,.12)}
+/* VOICE tender, joyful, a little ceremonial
+   IDEA the printed invitation come to life: dusk lake photo, gold, lilac paper, aguayo weave
+   COLOUR plum night, lilac paper, warm gold, rose accent
+   TYPE Pinyon Script names, Gloock display, Karla text */
+:root{--plum:#3a2140;--plum2:#2a1830;--ink:#2b1a2e;--soft:#6b5568;--paper:#fffafc;--lilac:#f6edf4;--lilac2:#efe2ee;--rose:#b03a6c;--rose2:#cf4f74;--gold:#b98b3e;--gold2:#f3cf86;--line:rgba(58,33,64,.14);--goldline:rgba(185,139,62,.45)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em;margin:0}
+body{margin:0;background:var(--lilac);color:var(--ink);font:17px/1.65 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 a{color:var(--rose)}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.lang{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:max(5vw,16px);display:flex;gap:4px;z-index:5}
-.lang button{font:500 13px Karla,sans-serif;color:#fff;background:rgba(43,26,46,.35);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 11px;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.narrow{max-width:760px}
+/* language */
+.lang{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:max(4vw,16px);display:flex;gap:4px;z-index:6}
+.lang button{font:500 13px Karla,sans-serif;color:#fff;background:rgba(42,24,48,.35);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 11px;cursor:pointer;backdrop-filter:blur(4px)}
 .lang button[aria-pressed=true]{background:#fff;color:var(--plum)}
-.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;color:#fff;background:#3b2a4a url(../photos/atardecer-lila.jpg) center/cover;margin-top:calc(-1*env(safe-area-inset-top,0px))}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,46,.15) 0%,rgba(43,26,46,0) 35%,rgba(43,26,46,.72) 100%)}
-.hero .wrap{position:relative;width:100%;padding-bottom:clamp(32px,6vw,72px)}
-.kicker{font-size:15px;opacity:.95;margin:0 0 6px}
-.names{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(58px,11vw,128px);line-height:1;margin:0 0 10px}
-.when{font-family:Gloock,serif;font-size:clamp(20px,3vw,28px);margin:0}
-.open{max-width:34em;font-size:clamp(17px,2vw,20px);margin:14px 0 22px;opacity:.97}
-.cd{display:flex;gap:10px;margin:6px 0 22px;flex-wrap:wrap}.cd div{min-width:74px;padding:10px 8px 8px;border-radius:14px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.28);text-align:center;color:#fff}.cd b{display:block;font-family:Gloock,serif;font-weight:400;font-size:32px;line-height:1;font-variant-numeric:tabular-nums}.cd span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-top:5px;opacity:.9}@media(max-width:420px){.cd div{min-width:0;flex:1}.cd b{font-size:26px}}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;font:700 15px Karla,sans-serif;text-decoration:none;border:0;cursor:pointer}
-.btn.main{background:var(--rose);color:#fff}
-.btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.6)}
-.btn.dark{background:var(--plum);color:#fff}
-.btn[aria-disabled=true]{opacity:.55;cursor:default}
-.aguayo{height:14px;background:repeating-linear-gradient(90deg,#c41e5b 0 18px,#f2a63b 18px 30px,#1d8a6b 30px 40px,#5b2a86 40px 58px,#e8503a 58px 66px,#f7d34a 66px 72px,#2a4f9b 72px 88px)}
-.aguayo.thin{height:6px}
-section{padding-block:clamp(44px,7vw,84px)}
-.eyebrow{color:var(--rose);font-weight:700;font-size:15px;margin:0 0 8px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.lead{font-size:19px;color:var(--soft);margin:12px 0 0}
-.quote{font-family:Gloock,serif;font-size:clamp(22px,3vw,30px);line-height:1.25;margin:0}
-.storygrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,3vw,40px);align-items:center}
-@media(max-width:900px){.storygrid{grid-template-columns:1fr}}
-.map{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#e8f0f7}
+/* hero like the card */
+.hero{position:relative;min-height:max(100svh,640px);display:flex;align-items:stretch;justify-content:center;color:#fff;text-align:center;background:#3a2140 url(../photos/atardecer-lila.jpg) 50% 45%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,20,52,.55) 0%,rgba(38,20,52,.15) 34%,rgba(38,20,52,.12) 52%,rgba(38,20,52,.7) 80%,rgba(38,20,52,.9) 100%)}
+.hero .frame{position:absolute;inset:clamp(12px,2.4vw,26px);border:1px solid rgba(255,255,255,.42);pointer-events:none}
+.hero .in{position:relative;z-index:1;width:100%;max-width:900px;padding:calc(70px + env(safe-area-inset-top,0px)) 24px clamp(36px,6vh,64px);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.motif{display:flex;gap:8px;justify-content:center;margin:0 0 12px}
+.motif i{width:8px;height:8px;transform:rotate(45deg);display:block}
+.hero .mid{margin-bottom:clamp(20px,9vh,110px)}
+.hero .open{font-size:clamp(16px,2vw,19px);max-width:30em;margin:0 auto;opacity:.96}
+.names{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(60px,12vw,140px);line-height:1;margin:0;text-shadow:0 3px 18px rgba(20,8,30,.45)}
+.amp{color:var(--gold2)}
+.when{font-family:Gloock,serif;font-size:clamp(22px,3.2vw,32px);margin:6px 0 0;text-shadow:0 1px 10px rgba(20,8,30,.55)}
+.where{font-family:Gloock,serif;color:var(--gold2);font-size:clamp(18px,2.4vw,23px);margin:2px 0 0;text-shadow:0 1px 8px rgba(20,8,30,.6)}
+.cd{display:flex;gap:10px;justify-content:center;margin:0 auto 18px;flex-wrap:wrap}
+.cd div{min-width:78px;padding:10px 8px 8px;border-radius:12px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(243,207,134,.45);text-align:center}
+.cd b{display:block;font-family:Gloock,serif;font-weight:400;font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
+.cd span{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-top:6px;opacity:.9}
+@media(max-width:420px){.cd div{min-width:0;flex:1}.cd b{font-size:26px}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:700 15px Karla,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.gold{background:linear-gradient(180deg,#f6d797,#d9ad5c);color:#2a1830;box-shadow:0 6px 18px rgba(185,139,62,.35)}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn.plum{background:var(--plum);color:#fff}
+.btn.line{background:transparent;color:var(--plum);border:1px solid var(--line)}
+.btn[disabled]{opacity:.55;cursor:default;transform:none}
+.aguayo{height:12px;background:repeating-linear-gradient(90deg,#c41e5b 0 18px,#f2a63b 18px 30px,#1d8a6b 30px 40px,#5b2a86 40px 58px,#e8503a 58px 66px,#f7d34a 66px 72px,#2a4f9b 72px 88px)}
+.aguayo.thin{height:5px}
+/* sections */
+section{padding-block:clamp(56px,8vw,100px);position:relative}
+.head{text-align:center;margin-bottom:clamp(26px,4vw,44px)}
+.eyebrow{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 10px}
+.head h2{font-size:clamp(32px,5vw,52px)}
+.rule{width:90px;height:1px;background:var(--gold);margin:18px auto 0;position:relative}
+.rule::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;background:var(--gold);transform:translate(-50%,-50%) rotate(45deg)}
+.lead{font-size:18px;color:var(--soft);margin:12px auto 0;max-width:36em}
+.paper{background:linear-gradient(175deg,#fffafc 0%,var(--lilac) 100%)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:clamp(22px,3vw,34px);position:relative;box-shadow:0 10px 30px rgba(58,33,64,.07)}
+.panel::after{content:"";position:absolute;inset:7px;border:1px solid var(--goldline);pointer-events:none}
+/* story */
+.quote{font-family:Gloock,serif;font-size:clamp(24px,3.2vw,34px);line-height:1.25;margin:0;text-align:center}
+.story-t{text-align:center;max-width:40em;margin:16px auto 0;color:var(--soft);font-size:18px}
+.map{margin:clamp(26px,4vw,40px) auto 0;max-width:900px;border-radius:12px;overflow:hidden;box-shadow:0 14px 40px rgba(58,33,64,.18)}
 .map svg{display:block;width:100%;height:auto}
-.story{background:var(--paper)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:26px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
-.card h3{font-size:24px;margin-bottom:6px}
-.card .t{font-family:Gloock,serif;font-size:20px;color:var(--rose)}
-.card p{margin:6px 0 0;color:var(--soft)}
-.tbc{display:inline-block;background:var(--rose-soft);color:#8e2b4c;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;margin-top:8px}
-.rsvp{background:var(--plum);color:#fff}
-.rsvp .lead{color:rgba(255,255,255,.82)}
-.rsvp h2{font-size:clamp(30px,4.5vw,46px)}
-.deadline{font-family:Gloock,serif;font-size:22px;margin:14px 0 22px;color:#ffd6e3}
-.online{background:var(--lav)}
-.tz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:8px;margin-top:22px}
-.tz div{background:var(--paper);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px}
-.tz b{font-weight:500}
-.tz span{font-variant-numeric:tabular-nums;color:var(--rose);font-weight:700;white-space:nowrap}
-.gal{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:10px;margin-top:24px}
-.gal img{width:100%;height:clamp(220px,32vw,380px);object-fit:cover;border-radius:14px;display:block}
-.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:24px}
-.info .card h3{font-size:21px}
-footer{background:var(--plum);color:#fff;text-align:center;padding-block:48px calc(48px + env(safe-area-inset-bottom,0px))}
-footer .names{font-size:clamp(44px,7vw,72px)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px;margin:22px auto 0}
+.facts div{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:16px 18px;text-align:center}
+.facts b{display:block;font-family:Gloock,serif;font-weight:400;font-size:26px;color:var(--rose);line-height:1.1}
+.facts span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.facts{grid-template-columns:1fr 1fr}.facts b{font-size:22px}}
+/* day */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:28px 24px;text-align:center;position:relative}
+.card::after{content:"";position:absolute;inset:6px;border:1px solid var(--goldline);pointer-events:none}
+.card h3{font-size:26px}
+.card .t{font-family:Gloock,serif;font-size:20px;color:var(--rose);margin-top:6px}
+.card p{margin:8px 0 0;color:var(--soft)}
+.ico{width:34px;height:34px;margin:0 auto 10px;color:var(--gold)}
+.ico svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mode-c .only-r{display:none!important}
+.mode-online .not-online{display:none!important}
+/* rsvp */
+.rsvp{background:var(--plum);color:#fff;overflow:hidden}
+.rsvp::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(243,207,134,.16),transparent 60%)}
+.rsvp .head h2{color:#fff}.rsvp .eyebrow{color:var(--gold2)}.rsvp .lead{color:rgba(255,255,255,.8)}.rsvp .rule,.rsvp .rule::after{background:var(--gold2)}
+.deadline{font-family:Gloock,serif;color:var(--gold2);font-size:21px;margin-top:10px}
+.form{color:var(--ink);text-align:left}
+.steps{display:flex;gap:6px;margin:0 0 22px}
+.steps i{flex:1;height:4px;border-radius:4px;background:var(--lilac2)}
+.steps i.on{background:linear-gradient(90deg,#d9ad5c,var(--rose))}
+.form h3{font-size:26px;margin:0 0 4px}
+.form .hint{color:var(--soft);font-size:15px;margin:0 0 18px}
+.q{margin:0 0 20px;border:0;padding:0}
+.q>legend,.q>label.l{display:block;font-weight:700;font-size:15.5px;margin-bottom:8px;padding:0}
+.q small{font-weight:400;color:var(--soft)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opt span{display:inline-flex;align-items:center;min-height:42px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;cursor:pointer;transition:background .15s,border-color .15s}
+.opt input:checked+span{background:var(--plum);border-color:var(--plum);color:#fff}
+.opt input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.opts.big .opt{flex:1 1 220px}.opts.big .opt span{width:100%;justify-content:center;min-height:52px;font-weight:700}
+input.tx,textarea.tx,select.tx{width:100%;font:16px Karla,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+input.tx:focus,textarea.tx:focus,select.tx:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
+textarea.tx{min-height:90px;resize:vertical}
+.person{display:grid;grid-template-columns:1fr 150px 90px 40px;gap:8px;margin-bottom:8px;align-items:center}
+.person .x{width:40px;height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--soft);font-size:20px;cursor:pointer}
+@media(max-width:560px){.person{grid-template-columns:1fr 1fr 40px}.person input.nm{grid-column:1/-1}.person .age{grid-column:auto}}
+.addp{background:none;border:1px dashed var(--goldline);color:var(--plum);border-radius:10px;padding:9px 14px;font:700 14px Karla,sans-serif;cursor:pointer}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.err{color:#b3261e;font-size:14px;margin:6px 0 0}
+.done{text-align:center;padding:16px 0}
+.done .names{font-size:clamp(44px,7vw,64px);color:var(--plum);text-shadow:none}
+.seats{margin-top:14px;color:rgba(255,255,255,.78);font-size:15px;text-align:center}
+/* online */
+.online{background:linear-gradient(180deg,var(--lilac2),var(--lilac))}
+.tz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px;margin-top:24px}
+.tz div{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:11px 16px;display:flex;justify-content:space-between;gap:10px}
+.tz b{font-weight:500}.tz span{color:var(--rose);font-weight:700;white-space:nowrap}
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px}
+.gal img{width:100%;height:clamp(220px,32vw,400px);object-fit:cover;display:block;border-radius:4px;box-shadow:0 10px 26px rgba(58,33,64,.16)}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr}.gal img:last-child{grid-column:1/-1}}
+/* faq */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px;max-width:900px;margin:0 auto}
+.info .card{text-align:left}.info .card h3{font-size:22px}
+.faq{max-width:780px;margin:34px auto 0}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:4px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 50px 16px 20px;font-family:Gloock,serif;font-size:19px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--gold);font:400 26px Karla,sans-serif}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0;padding:0 20px 18px;color:var(--soft)}
+footer{background:var(--plum2);color:#fff;text-align:center;padding-block:56px calc(56px + env(safe-area-inset-bottom,0px))}
+footer .names{font-size:clamp(46px,7vw,76px)}
 footer p{margin:6px 0;opacity:.85}
-.mode-c .only-r{display:none}
-.mode-online .not-online{display:none}
-@media(max-width:760px){.two{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal img:last-child{grid-column:1/-1}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<div class="lang" role="group" aria-label="Langue">
+<div class="lang" role="group" aria-label="Langue · Idioma · Language">
   <button data-l="fr" aria-pressed="true">FR</button><button data-l="es" aria-pressed="false">ES</button><button data-l="en" aria-pressed="false">EN</button>
 </div>
 
 <header class="hero">
-  <div class="wrap">
-    <p class="kicker" data-i="kicker">Nous nous marions</p>
-    <h1 class="names">Laura & Grover</h1>
-    <p class="when"><span data-i="date">Samedi 5 juin 2027</span> · Dunham, Québec</p>
-    <p class="open" data-i="open">Après 16 370 km et un oui, nous avons la joie de vous inviter à notre mariage.</p>
-    <div class="cd" id="cd" aria-live="off"><div><b id="cdD">0</b><span data-i="cdD">jours</span></div><div><b id="cdH">0</b><span data-i="cdH">heures</span></div><div><b id="cdM">0</b><span data-i="cdM">minutes</span></div><div><b id="cdS">0</b><span data-i="cdS">secondes</span></div></div>
-    <div class="btns">
-      <a class="btn main not-online" href="#rsvp" data-i="btnRsvp">Répondre</a>
-      <a class="btn ghost" href="#en-ligne" data-i="btnOnline">Suivre en direct</a>
-      <a class="btn ghost not-online" href="#jour" data-i="btnDay">Le jour J</a>
+  <div class="frame" aria-hidden="true"></div>
+  <div class="in">
+    <div>
+      <div class="motif" aria-hidden="true"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div>
+      <p class="open" data-i="open">Après 16 370 km et un oui, nous avons la joie de vous inviter à notre mariage.</p>
+    </div>
+    <div class="mid">
+      <h1 class="names">Laura <span class="amp">&amp;</span> Grover</h1>
+      <p class="when" data-i="date">Samedi 5 juin 2027</p>
+      <p class="where">Dunham, Québec</p>
+    </div>
+    <div>
+      <div class="cd" id="cd"><div><b id="cdD">0</b><span data-i="cdD">jours</span></div><div><b id="cdH">0</b><span data-i="cdH">heures</span></div><div><b id="cdM">0</b><span data-i="cdM">minutes</span></div><div><b id="cdS">0</b><span data-i="cdS">secondes</span></div></div>
+      <div class="btns">
+        <a class="btn gold not-online" href="#rsvp" data-i="btnRsvp">Répondre</a>
+        <a class="btn ghost" href="#en-ligne" data-i="btnOnline">Suivre en direct</a>
+        <a class="btn ghost not-online" href="#jour" data-i="btnDay">Le jour J</a>
+      </div>
     </div>
   </div>
 </header>
 <div class="aguayo" aria-hidden="true"></div>
 
-<section class="story">
-  <div class="wrap storygrid">
-    <div>
-      <p class="eyebrow" data-i="storyEy">Notre chemin</p>
-      <p class="quote" data-i="quote">De l'Illimani au Saint-Laurent, nos chemins se rejoignent à Dunham.</p>
-      <p class="lead" data-i="story">Laura est québécoise, cuisinière et missionnaire, et elle a un faible pour les bébés et les chats. Grover est bolivien, ingénieur, et docteur en robotique. Dieu a uni leurs chemins à Québec.</p>
-    </div>
-    <div class="map">
-<svg viewBox="0 0 760 540" role="img"><title>Carte : de La Paz à Dunham, en passant par la Suisse, Besançon et Québec</title>
+<section class="paper" id="chemin">
+  <div class="wrap">
+    <div class="head rv"><p class="eyebrow" data-i="storyEy">Notre chemin</p><p class="quote" data-i="quote">De l'Illimani au Saint-Laurent, nos chemins se rejoignent à Dunham.</p><div class="rule"></div></div>
+    <p class="story-t rv" data-i="story"></p>
+    <div class="map rv"><svg viewBox="0 0 760 540" role="img"><title>Carte : de La Paz à Dunham, en passant par la Suisse, Besançon et Québec</title>
 <defs><radialGradient id="vg" cx="50%" cy="48%" r="70%"><stop offset="55%" stop-color="#f1e6cc"/><stop offset="100%" stop-color="#d9c398"/></radialGradient>
  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7d5f37" stroke-width=".5" opacity=".25"/></pattern>
  <marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9b2c22" stroke-width="1.6"/></marker></defs>
@@ -150,87 +220,55 @@ footer p{margin:6px 0;opacity:.85}
 <g font-family="Karla,sans-serif" fill="#3b2614"><text x="685.3" y="333.2" font-family="Gloock,serif" font-size="18" text-anchor="end">Québec</text><text x="685.3" y="350.2" font-size="12.5" fill="#6e5236" text-anchor="end" data-i="mapQc">la maison de Laura</text><text x="572.9" y="439.7" font-size="12" fill="#6e5236" text-anchor="end">Montréal</text><text x="628.6" y="467.4" font-family="Gloock,serif" font-size="20" fill="#9b2c22">Dunham</text><text x="616.6" y="487.4" font-size="12.5" fill="#6e5236" text-anchor="middle" data-i="mapDun">où nous disons oui</text><text x="633.5" y="398.3" font-size="12.5" fill="#6e5236" text-anchor="end">224 km</text></g></g>
 <rect x="496" y="300" width="246" height="206" rx="6" fill="none" stroke="#7d5f37" stroke-width="1.2"/>
 <rect x="5" y="5" width="750" height="530" rx="9" fill="none" stroke="#7d5f37" stroke-width="1.6"/><rect x="10" y="10" width="740" height="520" rx="6" fill="none" stroke="#7d5f37" stroke-width=".6"/>
-</svg>
-
-    </div>
+</svg></div>
+    <div class="facts rv" id="facts"></div>
   </div>
 </section>
-<div class="aguayo thin" aria-hidden="true"></div>
 
 <section id="jour" class="not-online">
   <div class="wrap">
-    <p class="eyebrow" data-i="dayEy">Le jour J</p>
-    <h2 style="font-size:clamp(30px,4.5vw,46px)"><span data-i="date">Samedi 5 juin 2027</span></h2>
-    <p class="lead" data-i="dateNote">Date à confirmer : nous vous écrirons dès qu'elle sera officielle.</p>
-    <div class="cards">
-      <div class="card">
-        <h3 data-i="cer">Cérémonie</h3>
-        <div class="t" id="cerTime"></div>
-        <p id="cerPlace"></p>
-      </div>
-      <div class="card only-r">
-        <h3 data-i="rec">Réception</h3>
-        <div class="t" id="recTime"></div>
-        <p id="recPlace"></p>
-      </div>
-      <div class="card">
-        <h3 data-i="dressT">Tenue</h3>
-        <p data-i="dress">Chic champêtre. Les soirées de juin peuvent être fraîches : apportez une petite veste. Vos vêtements traditionnels sont les bienvenus !</p>
-      </div>
+    <div class="head rv"><p class="eyebrow" data-i="dayEy">Le jour J</p><h2 data-i="date">Samedi 5 juin 2027</h2><div class="rule"></div></div>
+    <div class="cards rv">
+      <div class="card"><div class="ico"><svg viewBox="0 0 32 32"><path d="M16 4v6M13 7h6M8 28V16l8-6 8 6v12M13 28v-6a3 3 0 0 1 6 0v6M5 28h22"/></svg></div><h3 data-i="cer">Cérémonie</h3><div class="t" id="cerTime"></div><p id="cerPlace"></p></div>
+      <div class="card only-r"><div class="ico"><svg viewBox="0 0 32 32"><path d="M10 4h4l-1 9a3 3 0 0 1-2 3v9M8 25h6M22 4h-4l1 9a3 3 0 0 0 2 3v9M18 25h6"/></svg></div><h3 data-i="rec">Réception</h3><div class="t" id="recTime"></div><p id="recPlace"></p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 32 32"><path d="M12 4l4 4 4-4 6 4-3 6-3-1v15H12V13l-3 1-3-6z"/></svg></div><h3 data-i="dressT">Tenue</h3><p data-i="dress"></p></div>
     </div>
   </div>
 </section>
 
 <section id="rsvp" class="rsvp not-online">
-  <div class="wrap two">
-    <div>
-      <p class="eyebrow" style="color:#ffb3c9" data-i="rsvpEy">Votre réponse</p>
-      <h2 data-i="rsvpT">Serez-vous des nôtres ?</h2>
-      <p class="deadline"><span data-i="rsvpBy">Merci de répondre avant le 24 avril 2027</span></p>
-      <div class="btns"><a class="btn main" id="rsvpBtn" target="_blank" rel="noopener" data-i="rsvpGo">Répondre au formulaire</a></div>
-      <p class="lead" id="rsvpSoon" hidden data-i="rsvpSoon">Le formulaire arrive bientôt.</p>
-    </div>
-    <div>
-      <p class="lead" data-i="rsvpWhy">Le formulaire prend deux minutes. Il nous aide à préparer votre place, le repas (allergies et régimes), les enfants et l'accueil des invités qui viennent de loin.</p>
-      <p class="lead" data-i="seats">Les noms écrits sur votre enveloppe sont les places que nous avons réservées pour vous.</p>
-    </div>
+  <div class="wrap narrow">
+    <div class="head rv"><p class="eyebrow" data-i="rsvpEy">Votre réponse</p><h2 data-i="rsvpT">Serez-vous des nôtres ?</h2><p class="deadline" data-i="rsvpBy"></p><div class="rule"></div></div>
+    <div class="panel form rv" id="form" aria-live="polite"></div>
+    <p class="seats" data-i="seats"></p>
   </div>
 </section>
 
 <section id="en-ligne" class="online">
   <div class="wrap">
-    <p class="eyebrow" data-i="onEy">En ligne</p>
-    <h2 style="font-size:clamp(28px,4vw,42px)" data-i="onT">Vous ne pouvez pas être là ? Suivez la cérémonie en direct.</h2>
-    <p class="lead" data-i="onLead">De La Paz à Paris, de Lima à Nairobi : vous êtes avec nous. Voici l'heure de la cérémonie chez vous.</p>
-    <div class="btns" style="margin-top:18px"><a class="btn dark" id="streamBtn" target="_blank" rel="noopener" data-i="onGo">Ouvrir le direct</a></div>
-    <p id="streamSoon" class="lead" hidden data-i="onSoon">Le lien du direct sera publié ici quelques jours avant le mariage.</p>
-    <div class="tz" id="tz"></div>
+    <div class="head rv"><p class="eyebrow" data-i="onEy">En ligne</p><h2 data-i="onT"></h2><p class="lead" data-i="onLead"></p><div class="rule"></div></div>
+    <div class="btns rv"><a class="btn plum" id="streamBtn" target="_blank" rel="noopener" data-i="onGo">Ouvrir le direct</a></div>
+    <p id="streamSoon" class="lead rv" style="text-align:center" data-i="onSoon"></p>
+    <div class="tz rv" id="tz"></div>
   </div>
 </section>
 
-<section>
+<section class="paper">
   <div class="wrap">
-    <p class="eyebrow" data-i="galEy">Le oui</p>
-    <h2 style="font-size:clamp(28px,4vw,42px)" data-i="galT">Un soir d'automne, au bord du lac</h2>
-    <div class="gal">
-      <img src="../photos/propuesta.jpg" alt="Grover à genou sur le quai, devant Laura" loading="lazy">
-      <img src="../photos/dijo-que-si.jpg" alt="Bouquet de roses et ruban « I said yes »" loading="lazy">
-      <img src="../photos/selfie.jpg" alt="Laura et Grover au bord du lac" loading="lazy">
+    <div class="head rv"><p class="eyebrow" data-i="galEy">Le oui</p><h2 data-i="galT"></h2><div class="rule"></div></div>
+    <div class="gal rv">
+      <img src="../photos/propuesta.jpg" alt="" loading="lazy">
+      <img src="../photos/dijo-que-si.jpg" alt="" loading="lazy">
+      <img src="../photos/selfie.jpg" alt="" loading="lazy">
     </div>
   </div>
 </section>
 
-<section class="story not-online">
+<section class="not-online" id="infos">
   <div class="wrap">
-    <p class="eyebrow" data-i="infoEy">Infos pratiques</p>
-    <div class="info">
-      <div class="card"><h3 data-i="airT">Venir à Dunham</h3><p data-i="air">L'aéroport le plus pratique est Montréal-Trudeau (YUL), à environ 1 h 15 de route de Dunham. Une voiture est recommandée.</p></div>
-      <div class="card"><h3 data-i="visaT">Invités de l'étranger</h3><p data-i="visa">Vérifiez dès maintenant si vous avez besoin d'un visa ou d'une AVE pour le Canada. Il vous faut une lettre d'invitation ? Écrivez-nous.</p></div>
-      <div class="card"><h3 data-i="hotelT">Hébergement</h3><p data-i="hotel">Début juin, c'est le début de la saison touristique. Réservez tôt : nos suggestions d'hébergement arrivent ici bientôt.</p></div>
-      <div class="card"><h3 data-i="kidsT">Enfants</h3><p data-i="kids">Les places réservées sont indiquées sur votre enveloppe. Un coin pour les enfants est prévu.</p></div>
-      <div class="card"><h3 data-i="giftT">Cadeaux</h3><p data-i="gift">Votre présence est notre plus beau cadeau. Pour ceux qui le souhaitent, nos idées de cadeaux seront ici bientôt.</p></div>
-      <div class="card"><h3 data-i="photoT">Photos</h3><p data-i="photo">Partagez vos photos avec #DeLaPazÀDunham. L'album commun sera ouvert le jour J.</p></div>
-    </div>
+    <div class="head rv"><p class="eyebrow" data-i="infoEy">Infos pratiques</p><h2 data-i="infoT"></h2><div class="rule"></div></div>
+    <div class="info rv" id="info"></div>
+    <div class="faq rv" id="faq"></div>
   </div>
 </section>
 
@@ -238,58 +276,212 @@ footer p{margin:6px 0;opacity:.85}
 <footer>
   <div class="wrap">
     <p data-i="close">Avec amour,</p>
-    <p class="names">Laura & Grover</p>
-    <p class="kicker" style="opacity:.75;font-size:14px" data-i="verse">« La corde à trois fils ne se rompt pas facilement. » Ecclésiaste 4:12</p>
+    <p class="names">Laura &amp; Grover</p>
+    <p style="opacity:.75;font-size:14px" data-i="verse"></p>
   </div>
 </footer>
 
 <script>
 {
-/* Edit here when the details are known */
+/* ===== Edit here when the details are known ===== */
 const CFG={
   ceremony:{time:null, place:null, address:null},
   reception:{time:null, place:null, address:null},
-  forms:{full:null, ceremony:null},
   stream:null
 };
+const FB={apiKey:"AIzaSyC9gJLjGOOZyJjgaKzwgmT7rxoTQKlu4oc",authDomain:"notre-marriage.firebaseapp.com",projectId:"notre-marriage",storageBucket:"notre-marriage.firebasestorage.app"};
+
 const T={
-fr:{kicker:"Nous nous marions",date:"Samedi 5 juin 2027",open:"Après 16 370 km et un oui, nous avons la joie de vous inviter à notre mariage.",btnRsvp:"Répondre",btnOnline:"Suivre en direct",btnDay:"Le jour J",storyEy:"Notre chemin",quote:"De l'Illimani au Saint-Laurent, nos chemins se rejoignent à Dunham.",story:"Laura est québécoise, cuisinière et missionnaire, et elle a un faible pour les bébés et les chats. Grover est bolivien, ingénieur, et docteur en robotique. Dieu a uni leurs chemins à Québec.",mapLaPaz:"Bolivie",mapCH:"Suisse",mapFR:"France",mapQc:"la maison de Laura",mapDun:"où nous disons oui",mapG:"Grover · 16 370 km",mapEq:"ÉQUATEUR",mapTitle:"De l'Illimani au Saint-Laurent",mapSub:"LAURA & GROVER · DUNHAM · 5 JUIN 2027",dayEy:"Le jour J",dateNote:"Date à confirmer : nous vous écrirons dès qu'elle sera officielle.",cer:"Cérémonie",rec:"Réception",dressT:"Tenue",dress:"Chic champêtre. Les soirées de juin peuvent être fraîches : apportez une petite veste. Vos vêtements traditionnels sont les bienvenus !",rsvpEy:"Votre réponse",rsvpT:"Serez-vous des nôtres ?",rsvpBy:"Merci de répondre avant le 24 avril 2027",rsvpGo:"Répondre au formulaire",rsvpSoon:"Le formulaire arrive bientôt.",rsvpWhy:"Le formulaire prend deux minutes. Il nous aide à préparer votre place, le repas (allergies et régimes), les enfants et l'accueil des invités qui viennent de loin.",seats:"Les noms écrits sur votre enveloppe sont les places que nous avons réservées pour vous.",onEy:"En ligne",onT:"Vous ne pouvez pas être là ? Suivez la cérémonie en direct.",onLead:"De La Paz à Paris, de Lima à Nairobi : vous êtes avec nous. Voici l'heure de la cérémonie chez vous.",onGo:"Ouvrir le direct",onSoon:"Le lien du direct sera publié ici quelques jours avant le mariage.",galEy:"Le oui",galT:"Un soir d'automne, au bord du lac",infoEy:"Infos pratiques",airT:"Venir à Dunham",air:"L'aéroport le plus pratique est Montréal-Trudeau (YUL), à environ 1 h 15 de route de Dunham. Une voiture est recommandée.",visaT:"Invités de l'étranger",visa:"Vérifiez dès maintenant si vous avez besoin d'un visa ou d'une AVE pour le Canada. Il vous faut une lettre d'invitation ? Écrivez-nous.",hotelT:"Hébergement",hotel:"Début juin, c'est le début de la saison touristique. Réservez tôt : nos suggestions d'hébergement arrivent ici bientôt.",kidsT:"Enfants",kids:"Les places réservées sont indiquées sur votre enveloppe. Un coin pour les enfants est prévu.",giftT:"Cadeaux",gift:"Votre présence est notre plus beau cadeau. Pour ceux qui le souhaitent, nos idées de cadeaux seront ici bientôt.",photoT:"Photos",photo:"Partagez vos photos avec #DeLaPazÀDunham. L'album commun sera ouvert le jour J.",close:"Avec amour,",verse:"« La corde à trois fils ne se rompt pas facilement. » Ecclésiaste 4:12",tbc:"À confirmer",timeTbc:"Heure à confirmer",placeTbc:"Lieu à Dunham, à confirmer",same:"même heure",cdD:"jours",cdH:"heures",cdM:"minutes",cdS:"secondes",zones:["Dunham, Québec","La Paz","Lima · Bogotá · Quito","Buenos Aires","Guatemala","Paris · Berne · Vienne","Nairobi","New Delhi","Beijing"]},
-es:{kicker:"Nos casamos",date:"Sábado 5 de junio de 2027",open:"Después de 16.370 km y un sí, tenemos la alegría de invitarte a nuestra boda.",btnRsvp:"Responder",btnOnline:"Ver en vivo",btnDay:"El gran día",storyEy:"Nuestro camino",quote:"Del Illimani al San Lorenzo, nuestros caminos se unen en Dunham.",story:"Laura es quebequense, cocinera y misionera, y tiene debilidad por los bebés y los gatos. Grover es boliviano, ingeniero y doctor en robótica. Dios unió sus caminos en Québec.",mapLaPaz:"Bolivia",mapCH:"Suiza",mapFR:"Francia",mapQc:"la casa de Laura",mapDun:"donde decimos sí",mapG:"Grover · 16.370 km",mapEq:"ECUADOR",mapTitle:"Del Illimani al San Lorenzo",mapSub:"LAURA & GROVER · DUNHAM · 5 DE JUNIO DE 2027",dayEy:"El gran día",dateNote:"Fecha por confirmar: te escribiremos en cuanto sea oficial.",cer:"Ceremonia",rec:"Recepción",dressT:"Vestimenta",dress:"Elegante campestre. Las noches de junio pueden ser frescas: trae un abrigo ligero. ¡Tu ropa tradicional es bienvenida!",rsvpEy:"Tu respuesta",rsvpT:"¿Nos acompañas?",rsvpBy:"Por favor responde antes del 24 de abril de 2027",rsvpGo:"Responder el formulario",rsvpSoon:"El formulario llega pronto.",rsvpWhy:"El formulario toma dos minutos. Nos ayuda a preparar tu lugar, la comida (alergias y dietas), a los niños y la llegada de quienes vienen de lejos.",seats:"Los nombres escritos en tu sobre son los lugares que reservamos para ti.",onEy:"En línea",onT:"¿No puedes venir? Acompáñanos en vivo.",onLead:"De La Paz a París, de Lima a Nairobi: estás con nosotros. Esta es la hora de la ceremonia donde vives.",onGo:"Abrir la transmisión",onSoon:"El enlace de la transmisión se publicará aquí unos días antes de la boda.",galEy:"El sí",galT:"Una tarde de otoño, junto al lago",infoEy:"Información práctica",airT:"Cómo llegar a Dunham",air:"El aeropuerto más práctico es Montréal-Trudeau (YUL), a unos 1 h 15 en auto de Dunham. Recomendamos venir en auto.",visaT:"Invitados del extranjero",visa:"Revisa desde ahora si necesitas visa o eTA para Canadá. ¿Necesitas una carta de invitación? Escríbenos.",hotelT:"Alojamiento",hotel:"A inicios de junio empieza la temporada turística. Reserva pronto: nuestras sugerencias de alojamiento llegarán aquí.",kidsT:"Niños",kids:"Los lugares reservados están escritos en tu sobre. Habrá un rincón para los niños.",giftT:"Regalos",gift:"Tu presencia es nuestro mejor regalo. Para quienes lo deseen, nuestras ideas de regalo estarán aquí pronto.",photoT:"Fotos",photo:"Comparte tus fotos con #DeLaPazÀDunham. El álbum común se abrirá el gran día.",close:"Con cariño,",verse:"« Cordón de tres dobleces no presto se rompe. » Eclesiastés 4:12",tbc:"Por confirmar",timeTbc:"Hora por confirmar",placeTbc:"Lugar en Dunham, por confirmar",same:"misma hora",cdD:"días",cdH:"horas",cdM:"minutos",cdS:"segundos",zones:["Dunham, Québec","La Paz","Lima · Bogotá · Quito","Buenos Aires","Guatemala","París · Berna · Viena","Nairobi","Nueva Delhi","Pekín"]},
-en:{kicker:"We're getting married",date:"Saturday, June 5, 2027",open:"After 16,370 km and one yes, we joyfully invite you to our wedding.",btnRsvp:"RSVP",btnOnline:"Watch live",btnDay:"The big day",storyEy:"Our path",quote:"From Illimani to the St. Lawrence, our paths meet in Dunham.",story:"Laura is Québécoise, a cook and a missionary, with a soft spot for babies and cats. Grover is Bolivian, an engineer and a doctor in robotics. God brought their paths together in Québec.",mapLaPaz:"Bolivia",mapCH:"Switzerland",mapFR:"France",mapQc:"Laura's home",mapDun:"where we say yes",mapG:"Grover · 16,370 km",mapEq:"EQUATOR",mapTitle:"From Illimani to the St. Lawrence",mapSub:"LAURA & GROVER · DUNHAM · JUNE 5, 2027",dayEy:"The big day",dateNote:"Date to be confirmed: we'll write as soon as it's official.",cer:"Ceremony",rec:"Reception",dressT:"Dress code",dress:"Garden chic. June evenings can be cool, so bring a light layer. Traditional clothing from your country is warmly welcome!",rsvpEy:"Your reply",rsvpT:"Will you join us?",rsvpBy:"Please reply by April 24, 2027",rsvpGo:"Open the RSVP form",rsvpSoon:"The form is coming soon.",rsvpWhy:"The form takes two minutes. It helps us prepare your seat, the meal (allergies and diets), the kids and the welcome for guests coming from far away.",seats:"The names on your envelope are the seats we have reserved for you.",onEy:"Online",onT:"Can't be there? Watch the ceremony live.",onLead:"From La Paz to Paris, from Lima to Nairobi: you're with us. Here's the ceremony time where you live.",onGo:"Open the livestream",onSoon:"The livestream link will be posted here a few days before the wedding.",galEy:"The yes",galT:"An autumn evening by the lake",infoEy:"Practical info",airT:"Getting to Dunham",air:"The most convenient airport is Montréal-Trudeau (YUL), about 1 h 15 by car from Dunham. A car is recommended.",visaT:"Guests from abroad",visa:"Check now whether you need a visa or an eTA for Canada. Need an invitation letter? Write to us.",hotelT:"Where to stay",hotel:"Early June is the start of tourist season. Book early: our lodging suggestions are coming here soon.",kidsT:"Kids",kids:"Your reserved seats are written on your envelope. There will be a kids' corner.",giftT:"Gifts",gift:"Your presence is our greatest gift. For those who wish, our gift ideas will be here soon.",photoT:"Photos",photo:"Share your photos with #DeLaPazÀDunham. The shared album opens on the big day.",close:"With love,",verse:"\"A threefold cord is not quickly broken.\" Ecclesiastes 4:12",tbc:"To be confirmed",timeTbc:"Time to be confirmed",placeTbc:"Venue in Dunham, to be confirmed",same:"same time",cdD:"days",cdH:"hours",cdM:"minutes",cdS:"seconds",zones:["Dunham, Québec","La Paz","Lima · Bogotá · Quito","Buenos Aires","Guatemala","Paris · Bern · Vienna","Nairobi","New Delhi","Beijing"]}
+fr:{date:"Samedi 5 juin 2027",open:"Après 16 370 km et un oui, nous avons la joie de vous inviter à notre mariage.",btnRsvp:"Répondre",btnOnline:"Suivre en direct",btnDay:"Le jour J",cdD:"jours",cdH:"heures",cdM:"minutes",cdS:"secondes",
+storyEy:"Notre chemin",quote:"De l'Illimani au Saint-Laurent, nos chemins se rejoignent à Dunham.",story:"Laura est québécoise, cuisinière et missionnaire, et elle a un faible pour les bébés et les chats. Grover est bolivien, ingénieur et docteur en robotique. Dieu a uni leurs chemins à Québec.",
+mapLaPaz:"Bolivie",mapCH:"Suisse",mapQc:"la maison de Laura",mapDun:"où nous disons oui",mapEq:"ÉQUATEUR",mapTitle:"De l'Illimani au Saint-Laurent",mapSub:"LAURA & GROVER · DUNHAM · 5 JUIN 2027",
+facts:[["16 370 km","le long chemin de Grover"],["6 869 km","La Paz → Dunham à vol d'oiseau"],["224 km","de Québec à Dunham pour Laura"],["4 pays","Bolivie, Suisse, France, Canada"],["même heure","à La Paz et à Dunham le 5 juin"],["hiver · été","l'hiver à La Paz, l'été à Dunham"]],
+dayEy:"Le jour J",cer:"Cérémonie",rec:"Réception",dressT:"Tenue",dress:"Chic champêtre. Les soirées de juin peuvent être fraîches : apportez une petite veste. Vos vêtements traditionnels sont les bienvenus !",timeTbc:"Heure à venir",placeTbc:"À Dunham · lieu exact bientôt ici",
+rsvpEy:"Votre réponse",rsvpT:"Serez-vous des nôtres ?",rsvpBy:"Merci de répondre avant le 24 avril 2027",seats:"Les noms écrits sur votre enveloppe sont les places que nous avons réservées pour vous.",
+onEy:"En ligne",onT:"Vous ne pouvez pas être là ? Suivez la cérémonie en direct.",onLead:"De La Paz à Paris, de Lima à Nairobi : vous êtes avec nous. Voici l'heure de la cérémonie chez vous.",onGo:"Ouvrir le direct",onSoon:"Le lien du direct sera publié ici quelques jours avant le mariage.",same:"même heure",
+zones:["Dunham, Québec","La Paz","Lima · Bogotá · Quito","Buenos Aires","Guatemala","Paris · Berne · Vienne","Nairobi","New Delhi","Beijing"],
+galEy:"Le oui",galT:"Un soir d'automne, au bord du lac",infoEy:"Infos pratiques",infoT:"Pour bien préparer votre venue",
+info:[["Venir à Dunham","L'aéroport le plus pratique est Montréal-Trudeau (YUL), à environ 1 h 15 de route. Une voiture est recommandée ; dites-nous si vous avez besoin d'un covoiturage."],["Invités de l'étranger","Vérifiez dès maintenant si vous avez besoin d'un visa ou d'une AVE pour le Canada. Il vous faut une lettre d'invitation ? Indiquez-le dans le formulaire."],["Hébergement","Début juin, c'est le début de la saison touristique dans les Cantons-de-l'Est. Réservez tôt : nos suggestions arrivent ici bientôt."],["Cadeaux","Votre présence est notre plus beau cadeau. Pour ceux qui le souhaitent, nos idées de cadeaux seront ici bientôt."]],
+faq:[["Les enfants sont-ils invités ?","Les places réservées pour votre famille sont écrites sur votre enveloppe. Un coin enfants est prévu."],["Dans quelle langue sera la cérémonie ?","En français et en espagnol, avec quelques mots en anglais. Tout le monde comprendra l'essentiel : l'amour !"],["Quel temps fait-il début juin ?","Les journées sont douces et les soirées plus fraîches, autour de 10 à 15 °C. Prévoyez une petite veste."],["Puis-je venir avec quelqu'un ?","Nous avons réservé un nombre précis de places, indiqué sur votre enveloppe. Merci de le respecter, cela nous aide beaucoup."],["Et si je ne peux pas venir ?","Répondez quand même au formulaire : vous pourrez nous laisser un message, et suivre la cérémonie en direct."],["Puis-je prendre des photos ?","Pendant la cérémonie, nous préférons des appareils rangés. Ensuite, partagez tout avec #DeLaPazÀDunham !"]],
+close:"Avec amour,",verse:"« La corde à trois fils ne se rompt pas facilement. » Ecclésiaste 4:12",
+f:{s1:"Vous",s1h:"Deux minutes, promis.",attend:"Serez-vous là ?",attR:["Oui, cérémonie et réception","Seulement la cérémonie","Non, nous ne pourrons pas"],attC:["Oui, avec joie","Non, nous ne pourrons pas"],people:"Qui vient ?",peopleH:"Une ligne par personne, enfants compris",peopleNo:"Votre nom",namePh:"Prénom et nom",adult:"Adulte",child:"Enfant",agePh:"Âge",addP:"+ Ajouter une personne",contact:"Courriel ou WhatsApp",contactH:"Pour les nouvelles et le lien du direct",
+s2:"Repas et besoins",s2c:"Besoins",s2h:"Pour que chacun se sente bien accueilli.",allergies:"Allergies",alls:["Aucune","Arachides","Noix","Fruits de mer","Poisson","Gluten (cœliaque)","Produits laitiers","Œufs","Sésame"],other:"Autre…",severe:"Une allergie est-elle grave (EpiPen) ?",yn:["Oui","Non"],ynm:["Oui","Non","Peut-être"],diet:"Régime",diets:["Aucun","Végétarien","Végane","Sans porc","Halal","Casher"],alcohol:"Buvez-vous de l'alcool ?",alcs:["Oui","Non","Un peu"],chair:"Faut-il une chaise haute ?",corner:"Un coin enfants avec gardienne vous aiderait-il ?",access:"Accessibilité",accessPh:"Fauteuil roulant, escaliers, audition…",langs:"Langue préférée",transport:"Transport",trs:["J'ai une voiture","Je peux covoiturer d'autres invités","J'ai besoin d'un transport"],
+s3:"Voyage",s3h:"Surtout pour ceux qui viennent de loin.",abroad:"Venez-vous de l'extérieur du Canada ?",arrival:"Date d'arrivée",visa:"Avez-vous besoin d'une lettre d'invitation pour le visa ?",lodging:"Voulez-vous des suggestions d'hébergement ?",stay:"Où logerez-vous ?",stayPh:"Hôtel, famille, pas encore décidé…",
+s4:"Pour le plaisir",s4h:"Rien d'obligatoire, tout est précieux pour nous.",brunch:"Brunch le dimanche 6 juin ?",trad:"Porterez-vous un vêtement traditionnel de votre pays ?",side:"Comment nous connaissez-vous ?",sides:["Côté Laura","Côté Grover","Les deux"],photos:"Pouvons-nous publier des photos où vous (ou vos enfants) apparaissez ?",song:"Une chanson qui vous fait danser",songPh:"Artiste · titre",congrats:"Écrivez « félicitations » dans votre langue",wish:"Un vœu pour notre première année",wishH:"Nous l'ouvrirons à notre premier anniversaire",cries:"Qui pleurera en premier ?",criesO:["Laura","Grover","Les deux"],help:"Voulez-vous aider ce jour-là ?",helps:["Montage","Musique","Une lecture","Accueil des invités"],msg:"Un message pour nous",
+miss:"Vous nous manquerez",missH:"Vous pourrez suivre la cérémonie en direct. Laissez-nous un mot si vous le souhaitez.",next:"Continuer",back:"Retour",send:"Envoyer ma réponse",sending:"Envoi…",need:"Merci de compléter les champs en rouge.",needAtt:"Choisissez une réponse.",needName:"Écrivez au moins un nom.",needContact:"Indiquez un courriel ou un numéro.",fail:"L'envoi n'a pas fonctionné. Vérifiez votre connexion et réessayez.",
+thanks:"Merci !",thanksYes:"Nous avons hâte de vous voir à Dunham.",thanksNo:"Merci de nous avoir répondu. Nous penserons à vous.",again:"Une erreur ? Renvoyez simplement le formulaire : nous garderons la réponse la plus récente.",again2:"Envoyer une autre réponse"}},
+es:{date:"Sábado 5 de junio de 2027",open:"Después de 16.370 km y un sí, tenemos la alegría de invitarte a nuestra boda.",btnRsvp:"Responder",btnOnline:"Ver en vivo",btnDay:"El gran día",cdD:"días",cdH:"horas",cdM:"minutos",cdS:"segundos",
+storyEy:"Nuestro camino",quote:"Del Illimani al San Lorenzo, nuestros caminos se unen en Dunham.",story:"Laura es quebequense, cocinera y misionera, y tiene debilidad por los bebés y los gatos. Grover es boliviano, ingeniero y doctor en robótica. Dios unió sus caminos en Québec.",
+mapLaPaz:"Bolivia",mapCH:"Suiza",mapQc:"la casa de Laura",mapDun:"donde decimos sí",mapEq:"ECUADOR",mapTitle:"Del Illimani al San Lorenzo",mapSub:"LAURA & GROVER · DUNHAM · 5 DE JUNIO DE 2027",
+facts:[["16.370 km","el largo camino de Grover"],["6.869 km","La Paz → Dunham en línea recta"],["224 km","de Québec a Dunham para Laura"],["4 países","Bolivia, Suiza, Francia, Canadá"],["misma hora","en La Paz y en Dunham el 5 de junio"],["invierno · verano","invierno en La Paz, verano en Dunham"]],
+dayEy:"El gran día",cer:"Ceremonia",rec:"Recepción",dressT:"Vestimenta",dress:"Elegante campestre. Las noches de junio pueden ser frescas: trae un abrigo ligero. ¡Tu ropa tradicional es bienvenida!",timeTbc:"Hora muy pronto",placeTbc:"En Dunham · lugar exacto muy pronto aquí",
+rsvpEy:"Tu respuesta",rsvpT:"¿Nos acompañas?",rsvpBy:"Por favor responde antes del 24 de abril de 2027",seats:"Los nombres escritos en tu sobre son los lugares que reservamos para ti.",
+onEy:"En línea",onT:"¿No puedes venir? Acompáñanos en vivo.",onLead:"De La Paz a París, de Lima a Nairobi: estás con nosotros. Esta es la hora de la ceremonia donde vives.",onGo:"Abrir la transmisión",onSoon:"El enlace de la transmisión se publicará aquí unos días antes de la boda.",same:"misma hora",
+zones:["Dunham, Québec","La Paz","Lima · Bogotá · Quito","Buenos Aires","Guatemala","París · Berna · Viena","Nairobi","Nueva Delhi","Pekín"],
+galEy:"El sí",galT:"Una tarde de otoño, junto al lago",infoEy:"Información práctica",infoT:"Para preparar tu viaje",
+info:[["Cómo llegar a Dunham","El aeropuerto más práctico es Montréal-Trudeau (YUL), a unos 1 h 15 en auto. Recomendamos venir en auto; avísanos si necesitas que alguien te lleve."],["Invitados del extranjero","Revisa desde ahora si necesitas visa o eTA para Canadá. ¿Necesitas una carta de invitación? Indícalo en el formulario."],["Alojamiento","A inicios de junio empieza la temporada turística en los Cantons-de-l'Est. Reserva pronto: nuestras sugerencias llegarán aquí."],["Regalos","Tu presencia es nuestro mejor regalo. Para quienes lo deseen, nuestras ideas de regalo estarán aquí pronto."]],
+faq:[["¿Los niños están invitados?","Los lugares reservados para tu familia están escritos en tu sobre. Habrá un rincón para los niños."],["¿En qué idioma será la ceremonia?","En francés y en español, con algunas palabras en inglés. Todos entenderán lo esencial: ¡el amor!"],["¿Qué clima hace a inicios de junio?","Los días son templados y las noches más frescas, entre 10 y 15 °C. Trae un abrigo ligero."],["¿Puedo venir con alguien más?","Reservamos un número preciso de lugares, indicado en tu sobre. Gracias por respetarlo, nos ayuda mucho."],["¿Y si no puedo venir?","Responde igual el formulario: podrás dejarnos un mensaje y ver la ceremonia en vivo."],["¿Puedo tomar fotos?","Durante la ceremonia preferimos los teléfonos guardados. Después, ¡comparte todo con #DeLaPazÀDunham!"]],
+close:"Con cariño,",verse:"« Cordón de tres dobleces no se rompe pronto. » Eclesiastés 4:12",
+f:{s1:"Tú",s1h:"Dos minutos, prometido.",attend:"¿Vendrás?",attR:["Sí, ceremonia y recepción","Solo la ceremonia","No podremos"],attC:["Sí, con alegría","No podremos"],people:"¿Quiénes vienen?",peopleH:"Una línea por persona, con los niños",peopleNo:"Tu nombre",namePh:"Nombre y apellido",adult:"Adulto",child:"Niño/a",agePh:"Edad",addP:"+ Agregar una persona",contact:"Correo o WhatsApp",contactH:"Para avisos y el enlace en vivo",
+s2:"Comida y necesidades",s2c:"Necesidades",s2h:"Para que todos se sientan bien recibidos.",allergies:"Alergias",alls:["Ninguna","Maní","Frutos secos","Mariscos","Pescado","Gluten (celiaquía)","Lácteos","Huevo","Sésamo"],other:"Otra…",severe:"¿Alguna alergia es grave (EpiPen)?",yn:["Sí","No"],ynm:["Sí","No","Tal vez"],diet:"Dieta",diets:["Ninguna","Vegetariana","Vegana","Sin cerdo","Halal","Kosher"],alcohol:"¿Tomas alcohol?",alcs:["Sí","No","Un poco"],chair:"¿Necesitan silla alta?",corner:"¿Te serviría un rincón de niños con cuidadora?",access:"Accesibilidad",accessPh:"Silla de ruedas, escaleras, audición…",langs:"Idioma preferido",transport:"Transporte",trs:["Tengo auto","Puedo llevar a otros invitados","Necesito transporte"],
+s3:"Viaje",s3h:"Sobre todo para quienes vienen de lejos.",abroad:"¿Vienes desde fuera de Canadá?",arrival:"Fecha de llegada",visa:"¿Necesitas carta de invitación para la visa?",lodging:"¿Quieres sugerencias de alojamiento?",stay:"¿Dónde te alojarás?",stayPh:"Hotel, familia, aún no sé…",
+s4:"Para divertirnos",s4h:"Nada es obligatorio, todo es valioso para nosotros.",brunch:"¿Brunch el domingo 6 de junio?",trad:"¿Usarás ropa tradicional de tu país?",side:"¿Cómo nos conoces?",sides:["Lado de Laura","Lado de Grover","Los dos"],photos:"¿Podemos publicar fotos donde aparezcas tú o tus hijos?",song:"Una canción que te hace bailar",songPh:"Artista · canción",congrats:"Escribe «felicidades» en tu idioma",wish:"Un deseo para nuestro primer año",wishH:"Lo abriremos en nuestro primer aniversario",cries:"¿Quién llorará primero?",criesO:["Laura","Grover","Los dos"],help:"¿Quieres ayudar ese día?",helps:["Montaje","Música","Una lectura","Recibir a los invitados"],msg:"Un mensaje para nosotros",
+miss:"Te extrañaremos",missH:"Podrás ver la ceremonia en vivo. Déjanos unas palabras si quieres.",next:"Continuar",back:"Atrás",send:"Enviar mi respuesta",sending:"Enviando…",need:"Completa los campos en rojo.",needAtt:"Elige una respuesta.",needName:"Escribe al menos un nombre.",needContact:"Indica un correo o un número.",fail:"No se pudo enviar. Revisa tu conexión e intenta de nuevo.",
+thanks:"¡Gracias!",thanksYes:"Tenemos muchas ganas de verte en Dunham.",thanksNo:"Gracias por responder. Pensaremos en ti.",again:"¿Un error? Envía el formulario de nuevo: guardaremos la respuesta más reciente.",again2:"Enviar otra respuesta"}},
+en:{date:"Saturday, June 5, 2027",open:"After 16,370 km and one yes, we joyfully invite you to our wedding.",btnRsvp:"RSVP",btnOnline:"Watch live",btnDay:"The big day",cdD:"days",cdH:"hours",cdM:"minutes",cdS:"seconds",
+storyEy:"Our path",quote:"From Illimani to the St. Lawrence, our paths meet in Dunham.",story:"Laura is Québécoise, a cook and a missionary, with a soft spot for babies and cats. Grover is Bolivian, an engineer and a doctor in robotics. God brought their paths together in Québec.",
+mapLaPaz:"Bolivia",mapCH:"Switzerland",mapQc:"Laura's home",mapDun:"where we say yes",mapEq:"EQUATOR",mapTitle:"From Illimani to the St. Lawrence",mapSub:"LAURA & GROVER · DUNHAM · JUNE 5, 2027",
+facts:[["16,370 km","Grover's long way around"],["6,869 km","La Paz → Dunham as the crow flies"],["224 km","Québec to Dunham for Laura"],["4 countries","Bolivia, Switzerland, France, Canada"],["same time","in La Paz and Dunham on June 5"],["winter · summer","winter in La Paz, summer in Dunham"]],
+dayEy:"The big day",cer:"Ceremony",rec:"Reception",dressT:"Dress code",dress:"Garden chic. June evenings can be cool, so bring a light layer. Traditional clothing from your country is warmly welcome!",timeTbc:"Time coming soon",placeTbc:"In Dunham · exact venue here soon",
+rsvpEy:"Your reply",rsvpT:"Will you join us?",rsvpBy:"Please reply by April 24, 2027",seats:"The names on your envelope are the seats we have reserved for you.",
+onEy:"Online",onT:"Can't be there? Watch the ceremony live.",onLead:"From La Paz to Paris, from Lima to Nairobi: you're with us. Here's the ceremony time where you live.",onGo:"Open the livestream",onSoon:"The livestream link will be posted here a few days before the wedding.",same:"same time",
+zones:["Dunham, Québec","La Paz","Lima · Bogotá · Quito","Buenos Aires","Guatemala","Paris · Bern · Vienna","Nairobi","New Delhi","Beijing"],
+galEy:"The yes",galT:"An autumn evening by the lake",infoEy:"Practical info",infoT:"To help you plan",
+info:[["Getting to Dunham","The most convenient airport is Montréal-Trudeau (YUL), about 1 h 15 by car. A car is recommended; let us know if you need a ride."],["Guests from abroad","Check now whether you need a visa or an eTA for Canada. Need an invitation letter? Say so in the form."],["Where to stay","Early June is the start of tourist season in the Eastern Townships. Book early: our suggestions are coming here soon."],["Gifts","Your presence is our greatest gift. For those who wish, our gift ideas will be here soon."]],
+faq:[["Are children invited?","The seats reserved for your family are written on your envelope. There will be a kids' corner."],["What language will the ceremony be in?","French and Spanish, with a few words in English. Everyone will understand the main thing: love!"],["What's the weather like in early June?","Mild days and cooler evenings, around 10 to 15 °C. Bring a light layer."],["Can I bring someone?","We have reserved a set number of seats, shown on your envelope. Thank you for keeping to it; it really helps us."],["What if I can't come?","Please still fill in the form: you can leave us a message and watch the ceremony live."],["Can I take photos?","During the ceremony we'd love phones put away. Afterwards, share everything with #DeLaPazÀDunham!"]],
+close:"With love,",verse:"\"A threefold cord is not quickly broken.\" Ecclesiastes 4:12",
+f:{s1:"You",s1h:"Two minutes, promise.",attend:"Will you be there?",attR:["Yes, ceremony and reception","Ceremony only","Sorry, we can't"],attC:["Yes, with joy","Sorry, we can't"],people:"Who's coming?",peopleH:"One line per person, kids included",peopleNo:"Your name",namePh:"First and last name",adult:"Adult",child:"Child",agePh:"Age",addP:"+ Add a person",contact:"Email or WhatsApp",contactH:"For updates and the livestream link",
+s2:"Meal and needs",s2c:"Needs",s2h:"So everyone feels welcome.",allergies:"Allergies",alls:["None","Peanuts","Tree nuts","Shellfish","Fish","Gluten (celiac)","Dairy","Eggs","Sesame"],other:"Other…",severe:"Is any allergy severe (EpiPen)?",yn:["Yes","No"],ynm:["Yes","No","Maybe"],diet:"Diet",diets:["None","Vegetarian","Vegan","No pork","Halal","Kosher"],alcohol:"Do you drink alcohol?",alcs:["Yes","No","A little"],chair:"Do you need a high chair?",corner:"Would a kids' corner with a sitter help?",access:"Accessibility",accessPh:"Wheelchair, stairs, hearing…",langs:"Preferred language",transport:"Transportation",trs:["I have a car","I can give other guests a ride","I need a ride"],
+s3:"Travel",s3h:"Mostly for guests coming from far away.",abroad:"Are you coming from outside Canada?",arrival:"Arrival date",visa:"Do you need an invitation letter for a visa?",lodging:"Would you like lodging suggestions?",stay:"Where will you stay?",stayPh:"Hotel, family, not sure yet…",
+s4:"Just for fun",s4h:"Nothing is required; everything means a lot to us.",brunch:"Brunch on Sunday, June 6?",trad:"Will you wear traditional clothing from your country?",side:"How do you know us?",sides:["Laura's side","Grover's side","Both"],photos:"May we post photos showing you or your kids?",song:"A song that gets you dancing",songPh:"Artist · song",congrats:"Write \"congratulations\" in your language",wish:"A wish for our first year",wishH:"We'll open it on our first anniversary",cries:"Who will cry first?",criesO:["Laura","Grover","Both"],help:"Would you like to help on the day?",helps:["Setup","Music","A reading","Welcoming guests"],msg:"A message for us",
+miss:"We'll miss you",missH:"You can watch the ceremony live. Leave us a few words if you like.",next:"Continue",back:"Back",send:"Send my reply",sending:"Sending…",need:"Please complete the fields in red.",needAtt:"Choose an answer.",needName:"Write at least one name.",needContact:"Add an email or a number.",fail:"Sending didn't work. Check your connection and try again.",
+thanks:"Thank you!",thanksYes:"We can't wait to see you in Dunham.",thanksNo:"Thank you for letting us know. We'll be thinking of you.",again:"Made a mistake? Just send the form again: we'll keep the most recent reply.",again2:"Send another reply"}}
 };
 const ZONES=["America/Toronto","America/La_Paz","America/Lima","America/Argentina/Buenos_Aires","America/Guatemala","Europe/Paris","Africa/Nairobi","Asia/Kolkata","Asia/Shanghai"];
 const qs=new URLSearchParams(location.search);
-const mode=qs.get("inv")||"r";
-document.body.classList.add("mode-"+(mode==="c"?"c":mode==="online"?"online":"r"));
-let L="fr";
-try{const s=localStorage.getItem("inv-lang");if(s&&T[s])L=s;}catch(e){}
+const mode=qs.get("inv")==="c"?"c":qs.get("inv")==="online"?"online":"r";
+document.body.classList.add("mode-"+mode);
+let L="fr";try{const s=localStorage.getItem("inv-lang");if(s&&T[s])L=s}catch(e){}
 const ql=qs.get("lang");if(ql&&T[ql])L=ql;
-function offsetMin(z){const d=new Date(Date.UTC(2027,5,5,16,0));const p=new Intl.DateTimeFormat("en-US",{timeZone:z,hour12:false,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(d);const g=k=>+p.find(x=>x.type===k).value;const loc=Date.UTC(g("year"),g("month")-1,g("day"),g("hour")%24,g("minute"));return (loc-d.getTime())/60000;}
-function fmt(min){min=((min%1440)+1440)%1440;const h=Math.floor(min/60),m=min%60;return L==="en"?((h%12)||12)+(m?":"+String(m).padStart(2,"0"):"")+(h<12?" am":" pm"):h+" h"+(m?" "+String(m).padStart(2,"0"):"");}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function offsetMin(z){const d=new Date(Date.UTC(2027,5,5,16,0));const p=new Intl.DateTimeFormat("en-US",{timeZone:z,hour12:false,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(d);const g=k=>+p.find(x=>x.type===k).value;return (Date.UTC(g("year"),g("month")-1,g("day"),g("hour")%24,g("minute"))-d.getTime())/60000}
+function fmt(min){min=((min%1440)+1440)%1440;const h=Math.floor(min/60),m=min%60;return L==="en"?((h%12)||12)+(m?":"+String(m).padStart(2,"0"):"")+(h<12?" am":" pm"):h+" h"+(m?" "+String(m).padStart(2,"0"):"")}
+
+/* ===== RSVP form ===== */
+const R={step:0,att:null,people:[{name:"",kid:false,age:""}],a:{},sent:false};
+const isNo=()=>R.att==="no";
+const withRec=()=>mode!=="c"&&R.att==="both";
+const kids=()=>R.people.some(p=>p.kid);
+function stepsList(){if(isNo())return["s1","miss"];return["s1","s2","s3","s4"]}
+function opt(name,val,label,type,checked){return `<label class="opt"><input type="${type||"radio"}" name="${name}" value="${esc(val)}" ${checked?"checked":""}><span>${esc(label)}</span></label>`}
+function radios(name,labels,vals){vals=vals||labels;return `<div class="opts">${labels.map((l,i)=>opt(name,vals[i],l,"radio",R.a[name]===vals[i])).join("")}</div>`}
+function checks(name,labels,vals){vals=vals||labels;const cur=R.a[name]||[];return `<div class="opts">${labels.map((l,i)=>opt(name,vals[i],l,"checkbox",cur.includes(vals[i]))).join("")}</div>`}
+const YN=["yes","no"],YNM=["yes","no","maybe"];
+function field(k,inner,label,hint){return `<fieldset class="q" data-q="${k}"><legend>${esc(label)}${hint?` <small>· ${esc(hint)}</small>`:""}</legend>${inner}</fieldset>`}
+function text(k,ph,area){const v=esc(R.a[k]||"");return area?`<textarea class="tx" name="${k}" placeholder="${esc(ph||"")}">${v}</textarea>`:`<input class="tx" name="${k}" value="${v}" placeholder="${esc(ph||"")}">`}
+function renderForm(){
+  const f=T[L].f,el=$("form");
+  if(R.sent){el.innerHTML=`<div class="done"><div class="motif"><i style="background:#c41e5b"></i><i style="background:#f2a63b"></i><i style="background:#1d8a6b"></i><i style="background:#5b2a86"></i><i style="background:#2a4f9b"></i></div><h3>${esc(f.thanks)}</h3><p class="hint" style="font-size:18px;margin-top:8px">${esc(isNo()?f.thanksNo:f.thanksYes)}</p><p class="names">Laura &amp; Grover</p><p class="hint">${esc(f.again)}</p><button class="btn line" type="button" data-act="again">${esc(f.again2)}</button></div>`;return}
+  const S=stepsList(),k=S[R.step];let h=`<div class="steps" aria-hidden="true">${S.map((_,i)=>`<i class="${i<=R.step?"on":""}"></i>`).join("")}</div>`;
+  if(k==="s1"){
+    const labs=mode==="c"?f.attC:f.attR,vals=mode==="c"?["cer","no"]:["both","cer","no"];
+    h+=`<h3>${esc(f.s1)}</h3><p class="hint">${esc(f.s1h)}</p>`;
+    h+=`<fieldset class="q" data-q="att"><legend>${esc(f.attend)}</legend><div class="opts big">${labs.map((l,i)=>opt("att",vals[i],l,"radio",R.att===vals[i])).join("")}</div></fieldset>`;
+    const no=isNo();
+    h+=`<fieldset class="q" data-q="people"><legend>${esc(no?f.peopleNo:f.people)}${no?"":` <small>· ${esc(f.peopleH)}</small>`}</legend>${(no?R.people.slice(0,1):R.people).map((p,i)=>`<div class="person" data-i="${i}"><input class="tx nm" data-p="name" value="${esc(p.name)}" placeholder="${esc(f.namePh)}" autocomplete="${i?"off":"name"}">${no?"":`<select class="tx" data-p="kid"><option value="0">${esc(f.adult)}</option><option value="1" ${p.kid?"selected":""}>${esc(f.child)}</option></select><input class="tx age" data-p="age" inputmode="numeric" value="${esc(p.age)}" placeholder="${esc(f.agePh)}" ${p.kid?"":"hidden"}>${i?`<button class="x" type="button" data-act="delp" aria-label="×">×</button>`:"<span></span>"}`}</div>`).join("")}${no?"":`<button class="addp" type="button" data-act="addp">${esc(f.addP)}</button>`}</fieldset>`;
+    h+=field("contact",text("contact","nom@exemple.com · +1 …"),f.contact,f.contactH);
+  }else if(k==="s2"){
+    h+=`<h3>${esc(withRec()?f.s2:f.s2c)}</h3><p class="hint">${esc(f.s2h)}</p>`;
+    if(withRec()){
+      h+=field("allergies",checks("allergies",f.alls,["none","peanuts","nuts","shellfish","fish","gluten","dairy","eggs","sesame"])+`<div style="margin-top:8px">${text("allergyOther",f.other)}</div>`,f.allergies);
+      h+=field("severe",radios("severe",f.yn,YN),f.severe);
+      h+=field("diet",checks("diet",f.diets,["none","vegetarian","vegan","nopork","halal","kosher"])+`<div style="margin-top:8px">${text("dietOther",f.other)}</div>`,f.diet);
+      h+=field("alcohol",radios("alcohol",f.alcs,["yes","no","little"]),f.alcohol);
+    }
+    if(kids()){h+=field("chair",radios("chair",f.yn,YN),f.chair);h+=field("corner",radios("corner",f.ynm,YNM),f.corner)}
+    h+=field("access",text("access",f.accessPh),f.access);
+    h+=field("langs",checks("langs",["Français","Español","English"],["fr","es","en"]),f.langs);
+    h+=field("transport",radios("transport",f.trs,["car","driver","need"]),f.transport);
+  }else if(k==="s3"){
+    h+=`<h3>${esc(f.s3)}</h3><p class="hint">${esc(f.s3h)}</p>`;
+    h+=field("abroad",radios("abroad",f.yn,YN),f.abroad);
+    if(R.a.abroad==="yes"){h+=field("arrival",`<input class="tx" type="date" name="arrival" min="2027-05-01" max="2027-06-30" value="${esc(R.a.arrival||"")}">`,f.arrival);h+=field("visa",radios("visa",f.yn,YN),f.visa);h+=field("lodging",radios("lodging",f.yn,YN),f.lodging)}
+    h+=field("stay",text("stay",f.stayPh),f.stay);
+  }else if(k==="s4"){
+    h+=`<h3>${esc(f.s4)}</h3><p class="hint">${esc(f.s4h)}</p>`;
+    if(withRec())h+=field("brunch",radios("brunch",f.ynm,YNM),f.brunch);
+    h+=field("trad",radios("trad",f.ynm,YNM),f.trad);
+    h+=field("side",radios("side",f.sides,["laura","grover","both"]),f.side);
+    h+=field("photos",radios("photos",f.yn,YN),f.photos);
+    if(withRec())h+=field("song",text("song",f.songPh),f.song);
+    h+=field("congrats",text("congrats","Felicidades · Congratulations · Glückwunsch…"),f.congrats);
+    h+=field("wish",text("wish","",true),f.wish,f.wishH);
+    h+=field("cries",radios("cries",f.criesO,["laura","grover","both"]),f.cries);
+    h+=field("help",checks("help",f.helps,["setup","music","reading","welcome"]),f.help);
+    h+=field("msg",text("msg","",true),f.msg);
+  }else if(k==="miss"){
+    h+=`<h3>${esc(f.miss)}</h3><p class="hint">${esc(f.missH)}</p>`;
+    h+=field("congrats",text("congrats","Felicidades · Congratulations…"),f.congrats);
+    h+=field("msg",text("msg","",true),f.msg);
+  }
+  const last=R.step===S.length-1;
+  h+=`<p class="err" id="ferr" role="alert"></p><div class="nav">${R.step?`<button class="btn line" type="button" data-act="back">${esc(f.back)}</button>`:"<span></span>"}<button class="btn ${last?"gold":"plum"}" type="button" data-act="${last?"send":"next"}">${esc(last?f.send:f.next)}</button></div>`;
+  el.innerHTML=h;
+}
+function collect(){const el=$("form");
+  el.querySelectorAll("[data-p]").forEach(inp=>{const i=+inp.closest(".person").dataset.i,p=R.people[i];if(!p)return;if(inp.dataset.p==="kid")p.kid=inp.value==="1";else p[inp.dataset.p]=inp.value.trim()});
+  const seen={};el.querySelectorAll("input[name],textarea[name]").forEach(inp=>{const n=inp.name;if(n==="att"){if(inp.checked)R.att=inp.value;return}
+    if(inp.type==="checkbox"){if(!seen[n]){seen[n]=1;R.a[n]=[]}if(inp.checked)R.a[n].push(inp.value)}else if(inp.type==="radio"){if(inp.checked)R.a[n]=inp.value}else R.a[n]=inp.value.trim()});
+}
+function validate(){const f=T[L].f,el=$("form");el.querySelectorAll(".q").forEach(q=>q.style.color="");let msg="";
+  if(stepsList()[R.step]!=="s1")return true;
+  const bad=k=>{const q=el.querySelector(`[data-q="${k}"]`);if(q)q.style.color="#b3261e"};
+  if(!R.att){bad("att");msg=f.needAtt}
+  else if(!R.people.some(p=>p.name)){bad("people");msg=f.needName}
+  else if(!isNo()&&!(R.a.contact||"").trim()){bad("contact");msg=f.needContact}
+  $("ferr").textContent=msg;return !msg}
+let fbP=null;
+function loadFB(){if(fbP)return fbP;const ld=src=>new Promise((ok,ko)=>{const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=ko;document.head.appendChild(s)});const b="https://www.gstatic.com/firebasejs/10.12.2/";
+  fbP=ld(b+"firebase-app-compat.js").then(()=>ld(b+"firebase-firestore-compat.js")).then(()=>{if(!firebase.apps.length)firebase.initializeApp(FB);return firebase.firestore()});fbP.catch(()=>{fbP=null});return fbP}
+async function send(btn){const f=T[L].f;btn.disabled=true;btn.textContent=f.sending;
+  const people=(isNo()?R.people.slice(0,1):R.people).filter(p=>p.name).map(p=>({name:p.name.slice(0,120),kid:!!p.kid,age:p.kid?String(p.age||"").slice(0,10):""}));
+  const keep=["contact","allergies","allergyOther","severe","diet","dietOther","alcohol","chair","corner","access","langs","transport","abroad","arrival","visa","lodging","stay","brunch","trad","side","photos","song","congrats","wish","cries","help","msg"];
+  const data={v:1,lang:L,inv:mode,attend:R.att,people,count:people.length};
+  keep.forEach(k=>{let v=R.a[k];if(v==null||v===""||(Array.isArray(v)&&!v.length))return;data[k]=Array.isArray(v)?v.slice(0,12):String(v).slice(0,1500)});
+  try{const db=await loadFB();data.at=firebase.firestore.FieldValue.serverTimestamp();await db.collection("rsvps").add(data);R.sent=true;try{localStorage.setItem("inv-sent","1")}catch(e){}renderForm();$("rsvp").scrollIntoView({behavior:"smooth"})}
+  catch(e){console.warn(e);btn.disabled=false;btn.textContent=f.send;$("ferr").textContent=f.fail}}
+$("form").addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;collect();
+  if(a==="addp"){R.people.push({name:"",kid:false,age:""});renderForm();const n=$("form").querySelectorAll(".person input.nm");n[n.length-1].focus();return}
+  if(a==="delp"){R.people.splice(+b.closest(".person").dataset.i,1);renderForm();return}
+  if(a==="next"){if(!validate())return;R.step++;renderForm();$("rsvp").scrollIntoView({behavior:"smooth"});return}
+  if(a==="back"){R.step=Math.max(0,R.step-1);renderForm();return}
+  if(a==="send"){if(!validate())return;send(b);return}
+  if(a==="again"){Object.assign(R,{step:0,att:null,people:[{name:"",kid:false,age:""}],a:{},sent:false});renderForm()}
+});
+$("form").addEventListener("change",e=>{const t=e.target;collect();
+  if(t.name==="att"){if(R.step===0)renderForm()}
+  else if(t.dataset.p==="kid"){const age=t.closest(".person").querySelector(".age");if(age)age.hidden=t.value!=="1"}
+  else if(t.name==="abroad")renderForm();
+  else if(t.type==="checkbox"&&(t.value==="none")&&t.checked){t.closest(".opts").querySelectorAll("input").forEach(x=>{if(x!==t)x.checked=false});collect()}
+  else if(t.type==="checkbox"&&t.checked){const n=t.closest(".opts").querySelector('input[value="none"]');if(n)n.checked=false;collect()}
+});
+
+/* ===== page ===== */
 function render(){
   const t=T[L];document.documentElement.lang=L;
-  document.querySelectorAll("[data-i]").forEach(el=>{const v=t[el.dataset.i];if(typeof v==="string")el.textContent=v;});
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=t[el.dataset.i];if(typeof v==="string")el.textContent=v});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
-  const slot=(o,timeId,placeId)=>{document.getElementById(timeId).textContent=o.time||t.timeTbc;const p=document.getElementById(placeId);p.textContent=o.place?(o.place+(o.address?", "+o.address:"")):t.placeTbc;};
+  const slot=(o,ti,pi)=>{$(ti).textContent=o.time||t.timeTbc;$(pi).textContent=o.place?(o.place+(o.address?", "+o.address:"")):t.placeTbc};
   slot(CFG.ceremony,"cerTime","cerPlace");slot(CFG.reception,"recTime","recPlace");
-  const form=mode==="c"?CFG.forms.ceremony:CFG.forms.full;const b=document.getElementById("rsvpBtn");
-  if(form){b.href=form;b.removeAttribute("aria-disabled");document.getElementById("rsvpSoon").hidden=true;}else{b.removeAttribute("href");b.setAttribute("aria-disabled","true");document.getElementById("rsvpSoon").hidden=false;}
-  const s=document.getElementById("streamBtn");if(CFG.stream){s.href=CFG.stream;s.hidden=false;document.getElementById("streamSoon").hidden=true;}else{s.hidden=true;document.getElementById("streamSoon").hidden=false;}
-  const base=offsetMin(ZONES[0]);let cer=null;if(CFG.ceremony.time){const m=CFG.ceremony.time.match(/(\d{1,2})\D*(\d{2})?/);if(m)cer=(+m[1])*60+(+(m[2]||0));}
-  document.getElementById("tz").innerHTML=ZONES.map((z,i)=>{const d=offsetMin(z)-base;let v;if(cer!==null)v=fmt(cer+d);else v=d===0?t.same:(d>0?"+":"−")+Math.abs(d/60).toString().replace(".5"," h 30").replace(/^(\d+)$/,"$1 h");return `<div><b>${t.zones[i]}</b><span>${v}</span></div>`;}).join("");
+  $("facts").innerHTML=t.facts.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("");
+  $("info").innerHTML=t.info.map(([a,b])=>`<div class="card"><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join("");
+  const open=[...document.querySelectorAll(".faq details")].map(d=>d.open);
+  $("faq").innerHTML=t.faq.map(([a,b],i)=>`<details ${open[i]?"open":""}><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join("");
+  const s=$("streamBtn");if(CFG.stream){s.href=CFG.stream;s.hidden=false;$("streamSoon").hidden=true}else{s.hidden=true;$("streamSoon").hidden=false}
+  const base=offsetMin(ZONES[0]);let cer=null;if(CFG.ceremony.time){const m=CFG.ceremony.time.match(/(\d{1,2})\D*(\d{2})?/);if(m)cer=(+m[1])*60+(+(m[2]||0))}
+  $("tz").innerHTML=ZONES.map((z,i)=>{const d=offsetMin(z)-base;const v=cer!==null?fmt(cer+d):d===0?t.same:(d>0?"+":"−")+Math.abs(d/60).toString().replace(".5"," h 30").replace(/^(\d+)$/,"$1 h");return `<div><b>${esc(t.zones[i])}</b><span>${v}</span></div>`}).join("");
+  collect();renderForm();
 }
-document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("inv-lang",L);}catch(e){}render();}));
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("inv-lang",L)}catch(e){}render()}));
 render();
-if(mode==="online"&&!location.hash)setTimeout(()=>document.getElementById("en-ligne").scrollIntoView(),300);
-
-// countdown to the wedding (Québec time; uses the ceremony time once it is set)
-function tick(){let tm="00:00";const mm=(CFG.ceremony.time||"").match(/(\d{1,2})\D*(\d{2})?/);if(mm)tm=mm[1].padStart(2,"0")+":"+(mm[2]||"00");const end=new Date("2027-06-05T"+tm+":00-04:00");let d=Math.max(0,end-new Date());
- if(d<=0){document.getElementById("cd").hidden=true;return;}
- const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4),S=Math.floor(d%6e4/1e3);
- cdD.textContent=D;cdH.textContent=H;cdM.textContent=String(M).padStart(2,"0");cdS.textContent=String(S).padStart(2,"0");}
+if(mode==="online"&&!location.hash)setTimeout(()=>$("en-ligne").scrollIntoView(),300);
+function tick(){let tm="00:00";const mm=(CFG.ceremony.time||"").match(/(\d{1,2})\D*(\d{2})?/);if(mm)tm=mm[1].padStart(2,"0")+":"+(mm[2]||"00");let d=new Date("2027-06-05T"+tm+":00-04:00")-new Date();
+  if(d<=0){$("cd").hidden=true;return}
+  $("cdD").textContent=Math.floor(d/864e5);$("cdH").textContent=Math.floor(d%864e5/36e5);$("cdM").textContent=String(Math.floor(d%36e5/6e4)).padStart(2,"0");$("cdS").textContent=String(Math.floor(d%6e4/1e3)).padStart(2,"0")}
 tick();setInterval(tick,1000);
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(el=>io.observe(el))}else document.querySelectorAll(".rv").forEach(el=>el.classList.add("in"));
 }
-
 </script>
 </body>
 </html>
